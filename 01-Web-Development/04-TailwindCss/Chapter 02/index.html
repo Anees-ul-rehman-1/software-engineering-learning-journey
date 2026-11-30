@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 02</title>
+    <link rel="stylesheet" href="../dist/output.css">
+</head>
+
+<body class="grid place-items-center gap-10 mb-10">
+    <button class="mt-7 bg-blue-600 px-4 py-2 text-white font-bold hover:opacity-90 w-full">Click me</button>
+
+    <!-- SPACEING SCALE PADDIND, MARGIN, GAP -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)]">
+        <div class="p-4 bg-red-300">All sides</div>
+        <div class="px-6 py-2 bg-violet-50">Horizontal 24px, vertical 8px</div>
+        <div class="pt-2 pr-4 pb-6 pl-8 bg-amber-50 inline-block">Alag alag sides</div>
+        <div class="m-4 mx-auto mt-10 bg-blue-50">Margin, mx-auto se center</div>
+        <div class="flex gap-4">Children ke beech 16px gap
+            <h1>Hello</h1>
+        </div>
+        <div class="space-y-4">Children ke beech vertical spacing</div>
+    </section>
+
+    <!-- SIZING -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)]">
+        <div class="w-64 h-32 bg-blue-50">Fixed: 256px x 128px</div>
+        <div class="w-1/2 bg-black/30">50% width</div>
+        <div class="w-full h-screen bg-violet-50">Full width, full viewport height</div>
+        <div class="min-h-screen bg-yellow-50">Kam az kam screen jitni height</div>
+        <div class="max-w-md mx-auto bg-sky-50">Max 448px, center mein</div>
+        <div class="size-3">width aur height dono 48px (v3.4+)</div>
+    </section>
+
+    <!-- TYPOGRAPHY -->
+    <section class="mt-20 shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <p class="text-sm">14px</p>
+        <p class="text-base">16px</p>
+        <p class="text-2xl">24px</p>
+
+        <p class="font-light">300</p>
+        <p class="font-semibold">600</p>
+        <p class="font-bold">700</p>
+
+        <p class="text-center">Center</p>
+        <p class="leading-relaxed">Line height</p>
+        <p class="tracking-wide">Letter spacing</p>
+        <p class="uppercase underline italic">Transform + decoration</p>
+        <p class="truncate">Lamba text ... se kat jayega</p>
+        <p class="line-clamp-3">3 lines ke baad ... </p>
+    </section>
+
+    <!-- COLORS -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <div class="bg-blue-500 text-white border border-black">Colors</div>
+        <p class="text-gray-600">Muted text</p>
+        <div class="bg-black/50">50% opacity black</div>
+        <div class="bg-[#1e293b]">Custom hex</div>
+    </section>
+
+    <!-- LAYOUT DISPLAY AND POSITION -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <div class="block">block</div>
+        <span class="inline-block">inline-block</span>
+        <div class="hidden">display: none</div>
+        <div class="hidden md:block">Mobile pe chhupa, md se upar dikhega</div>
+
+        <div class="relative z-10 bg-yellow-50 h-20">
+            <span class="absolute top-0 right-0">Corner badge</span>
+        </div>
+        <nav class="fixed top-0 inset-x-0 z-50 bg-blue-600 text-center text-white font-bold">Fixed navbar</nav>
+        <aside class="sticky top-4 bg-red-500">Sticky sidebar</aside>
+    </section>
+
+    <!-- FLEXBOX -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <div class="flex items-center justify-between bg-indigo-950 text-white font-bold">
+            <h1>Logo</h1>
+            <nav>Links</nav>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Class</th>
+                    <th>Kaam</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>flex-col</td>
+                    <td>Column direction</td>
+                </tr>
+                <tr>
+                    <td>flex-wap</td>
+                    <td>Wrap</td>
+                </tr>
+                <tr>
+                    <td>justify-start/center/end/between/around/evenly</td>
+                    <td>Main axis</td>
+                </tr>
+                <tr>
+                    <td>item-start/center/end/between/around/evenly</td>
+                    <td>Cross axis</td>
+                </tr>
+                <tr>
+                    <td>flex-1</td>
+                    <td>Bacha hua space le lo</td>
+                </tr>
+                <tr>
+                    <td>shrink-0</td>
+                    <td>Shrink mat ho</td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="min-h-screen flex items-center justify-center bg-amber-50">
+            <div>Bilkul center mein</div>
+        </div>
+    </section>
+
+    <!-- GRID -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <div class="grid grid-cols-3 gap-6">
+            <div class="bg-blue-50">1</div>
+            <div class="bg-blue-50">2</div>
+            <div class="bg-blue-50">3</div>
+        </div>
+
+        <!-- SPANING -->
+        <div class="grid grid-cols-6 gap-4">
+            <div class="col-span-4 bg-amber-50">Main</div>
+            <div class="col-span-2 bg-amber-50">sidebar</div>
+        </div>
+
+        <!-- AUTO FIT WITHOUT BREAKPOINTS RESPONSIVE -->
+        <div class="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-4">
+            <div class="bg-red-50">div 01</div>
+            <div class="bg-red-50">div 02</div>
+            <div class="bg-red-50">div 03</div>
+            <div class="bg-red-50">div 04</div>
+            <div class="bg-red-50">div 05</div>
+            <div class="bg-red-50">div 06</div>
+            <div class="bg-red-50">div 07</div>
+            <div class="bg-red-50">div 08</div>
+            <div class="bg-red-50">div 09</div>
+            <div class="bg-red-50">div 10</div>
+        </div>
+    </section>
+
+    <!-- BORDER, RADIUS, SHADOWS, RING -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <div class="border border-gray-300">1px border</div>
+        <div class="border-2 border-b-4 border-red-500">Alag widths</div>
+        <div class="rounded-lg bg-blue-600 text-white">Rounded</div>
+        <div class="rounded-full bg-blue-600 text-white">Circle (equal width/height ke saath)</div>
+        <div class="rounded-t-xl bg-blue-600 text-white">Sirf upar ke corners</div>
+
+        <div class="shadow-md">Shadow</div>
+        <div class="shadow-xl shadow-blue-500/30">Colored shadow</div>
+
+        <input class="focus:ring-2 focus:border-none focus:ring-blue-500 focus:outline-none px-3 border "
+            placeholder="Type text here" />
+
+        <ul class="divide-y bg-red-50 divide-gray-200">
+            <li class="p-1">Item</li>
+            <li class="p-1">Item</li>
+        </ul>
+    </section>
+
+    <!-- BACKGROUND AND GRADIENTS -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <div class="bg-linear-to-r from-purple-500 to-pink-500">Gradient</div>
+        <div class="bg-linear-to-br from-blue-500 via-purple-500 to-pink-500">3 colors</div>
+        <div class="bg-[url('/hero.jpg')] bg-cover bg-center">Image bg</div>
+    </section>
+
+    <!-- RESPONSIVE DESIGN (MOBILE FIRST) -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <table>
+            <thead>
+                <tr>
+                    <th>Prefix</th>
+                    <th>Min-width</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>sm:</td>
+                    <td>640px</td>
+                </tr>
+                <tr>
+                    <td>md:</td>
+                    <td>768px</td>
+                </tr>
+                <tr>
+                    <td>lg:</td>
+                    <td>1024px</td>
+                </tr>
+                <tr>
+                    <td>xl:</td>
+                    <td>1280px</td>
+                </tr>
+                <tr>
+                    <td>2xl:</td>
+                    <td>1536px</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="text-2xl md:text-4xl lg:text-6xl">Screen ke hisaab se size</h2>
+        Mobile pe stacked, tablet pe side by side
+        <div class="flex flex-col md:flex-row gap-4">
+            <div>div 1</div>
+            <div>div 2</div>
+            <div>div 3</div>
+        </div>
+
+        <nav class="hidden md:flex">Desktop nav</nav>
+        <button class="md:hidden">Hamburger</button>
+    </section>
+
+    <!-- STATE VARIANTS -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <button
+            class="bg-blue-600 px-3 py-1 text-white hover:bg-blue-700 active:scale-95 focus:ring-2 disabled:opacity-50 disabled:cursor-not-allowed transition-opacity">Button</button>
+        <input type="text"
+            class="border invalid:border-red-500 px-2 py-1 placeholde:text-gray-400 focus:border-blue-500 "
+            placeholder="Type here ...">
+
+        <li class="first:pt-0 last:pb-0 even:bg-white">Row</li>
+
+        <!-- GROUNP AND PEER -->
+        <div class="group p-4 hover:bg-blue-50 transition">
+            <h3 class="group-hover:text-blue-600">Title</h3>
+            <span class="opacity-0 group-hover:opacity-100 transition">Details</span>
+        </div>
+
+        <form>
+            <input type="email" class="peer border py-1 px-3" placeholder="Email address" required>
+            <p class="hidden peer-invalid::block text-red-500">Valid email daalo</p>
+            <button type="submit" class="bg-blue-500 text-white px-2 py-1">Submit</button>
+        </form>
+
+        <!-- NAMED GROUPS (NESTED CASES) -->
+        <div class="group/card">
+            <div class="group/btn">
+                <span class="group-hover/card:underline group-hover/btn:text-red-500">Text</span>
+            </div>
+        </div>
+
+        <!-- DARK MODE -->
+        <div class="bg-white text-black dark:bg-slate-900 dark:text-white">Dark mode support</div>
+    </section>
+
+    <!-- ARBITARY VALUES -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <div class="w-87.5 h-[calc(100vh-80px)] top-3.25 bg-[#fb4949] text-[17px]">Custom</div>
+        <div class="grid-cols-[200px_1fr_100px]">
+            Custom Grid
+            <div>Box 1</div>
+            <div>Box 2</div>
+            <div>Box 3</div>
+            <div>Box 4</div>
+            <div>Box 5</div>
+        </div>
+        <div class="mask-type:luminance">Arbitrary property</div>
+        <div class="bg-(--my-color)">CSS variable (v4 syntax)</div>
+    </section>
+
+    <!-- TRANSITIONS, TRANSFORMS, ANIMATIN -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <button
+            class="px-2 py-1 bg-blue-600 text-white font-bold transition duration-300 ease-in-out  hover:-translate-y-2 hover:rotate-3">
+            Hover me
+        </button>
+        <div class="transition-colors duration-200 hover:bg-gray-100">Sirf color animate</div>
+        <div class="animate-pulse bg-gray-400 h-6 rounded">Skelton loader</div>
+        <div class="animate-bounce">Bounce</div>
+    </section>
+
+    <!-- CUSTOMIZATION (V4 FEATURE) -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <p>@theme: design tokens</p>
+        <h1 class="text-brand font-display 3xl:text-7xl p-18">Custom theme</h1>
+        <button class="btn-primary">Visit here</button>
+    </section>
+
+    <!-- ADVANCED VARIENTS -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <!-- has child ke hisaab se parent style -->
+        <label class="has-:checked:bg-blue-50 has-:checked:border-blue-500 border p-4">
+            <input type="radio" /> Option
+        </label>
+
+        <!-- not -->
+        <li class="not-last:border-b">Item</li>
+
+        <!-- aria aur data attributes -->
+        <button aria-expanded="true" class="aria-expanded:bg-gray-200">Menu</button>
+        <div data-state="open" class="data-[state=open]:block hidden">Pannel</div>
+
+        <!-- arbitary variants -->
+        <div class="[&>p]:mb-4 [&_a]:underline">
+            <p>Is ka andar ke saare direct p ko margin milega</p>
+        </div>
+
+        <!-- pseudo elements -->
+        <p class="before:content-['*'] before:text-red-500 before:mr-1">Required field</p>
+        <p
+            class="before:content-[''] after:content-[''] before:w-10 after:w-10 before:h-1 after:h-1 flex gap-2 justify-center items-center before:bg-linear-to-r after:bg-linear-to-l before:to-red-500 after:to-red-500 after:rounded-3xl before:rounded-3xl">
+            Required field</p>
+
+        <!-- motion / print / orientation -->
+        <div class="motion-reduce:animate-none print:hidden landscape:flex">.......</div>
+    </section>
+
+    <!-- CONTAINER QUERIES -->
+    <section class="shadow shadow-blue-500 w-[min(100%-5rem,70rem)] p-[clamp(1rem,5vw,2rem)] space-y-3">
+        <div class="@container">
+            <div class="flex flex-col @md:flex-row @lg:gap-8">
+                Card jo apna container ki width ke hisaab se badalta hai
+            </div>
+        </div>
+
+        <!-- imortant modifier aur conflicts -->
+        <div class="p-4 !p-8 bg-red-50">!p-8 jeet jayega (imortant)</div>
+    </section>
+</body>
+
+</html>
