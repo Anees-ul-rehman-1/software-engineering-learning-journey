@@ -8,7 +8,7 @@ A selection of my standout builds highlighting UI craftsmanship, DOM logic, stat
 
 | Project | Tech Stack | Source Folder | Live Demo |
 | :--- | :--- | :--- | :--- |
-| Student Record Manager | HTML, CSS, JavaScript | [Folder](./01-Vanilla-Projects/21-student-record-manager) | [Live link]((https://student-record-manager-chi.vercel.app/)) |
+| Student Record Manager | HTML, CSS, JavaScript | [Folder](./01-Vanilla-Projects/21-student-record-manager) | [Live link](https://student-record-manager-chi.vercel.app/) |
 | Grade Flow | HTML, CSS, JavaScript | [Folder](./01-Vanilla-Projects/16-grading-system) | [Live link](https://software-engineering-learning-journ-navy.vercel.app/) |
 | Shortly URL Shortener | HTML, CSS, JavaScript, API | [Folder](./01-Vanilla-Projects/25-url-shortening-web-app) | [Live link](https://url-shortening-mocha.vercel.app/) |
 | String Lab | HTML, CSS, JavaScript | [Folder](./01-Vanilla-Projects/17-string-utility-toolkit) | [Live link](https://string-utility-toolkit.vercel.app/) |

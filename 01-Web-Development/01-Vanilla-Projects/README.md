@@ -15,7 +15,7 @@ A collection of foundational frontend and interactive web applications built usi
 | Project | Tech Stack | Source Folder | Live Demo |
 | :--- | :--- | :--- | :--- |
 | Advice Generator App | HTML, CSS, JS, API | [Folder](./01-Vanilla-Projects/27-advice-generator-app) | [Live link](https://advice-generator-27.netlify.app/) |
-| Room Homepage | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/26-room-homepage) | [Live link](https://room-homepage-26.netlify.app/) |
+| Room Homepage | HTML, CSS, JS | [Folder](./26-room-homepage) | [Live link](https://room-homepage-26.netlify.app/) |
 | URL Shortening Web App (Shortly) | HTML, CSS, JS, API | [Folder](./01-Vanilla-Projects/25-url-shortening-web-app) | [Live link](https://url-shortening-mocha.vercel.app/) |
 | Intro Signup Form | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/24-intro-signup-form) | [Live link](https://intro-signup-form-red.vercel.app/) |
 | Ping Coming Soon Page | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/23-ping-coming-soon-page) | [Live link](https://ping-coming-soon-page-flame.vercel.app/) |
