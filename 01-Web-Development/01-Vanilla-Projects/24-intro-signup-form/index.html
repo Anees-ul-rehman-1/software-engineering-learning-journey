@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO PRIMARY META TAGS -->
+  <title>Intro Sign Up Form | Frontend Mentor Practice Project</title>
+  <meta name="title" content="Intro Sign Up Form | Frontend Mentor Practice Project">
+  <meta name="description"
+    content="A responsive sign-up form component built with HTML and Tailwind CSS as a Frontend Mentor practice project.">
+  <meta name="author" content="Anees Ul Rehman">
+  <meta name="keywords"
+    content="intro sign up form, Frontend Mentor, Tailwind CSS, HTML, responsive sign up form, frontend practice project">
+  <meta name="robots" content="index, follow">
+
+  <!-- CANONICAL URL -->
+  <link rel="canonical" href="https://intro-component-with-signup-form-ma-theta.vercel.app/">
+
+  <!-- OPEN GRAPH / FACEBOOK / LINKEDIN -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://intro-component-with-signup-form-ma-theta.vercel.app/">
+  <meta property="og:title" content="Intro Sign Up Form | Frontend Mentor Practice Project">
+  <meta property="og:description"
+    content="A responsive sign-up form component built with HTML and Tailwind CSS as a Frontend Mentor practice project.">
+  <meta property="og:image" content="https://intro-component-with-signup-form-ma-theta.vercel.app/preview.jpg">
+  <meta property="og:site_name" content="Intro Sign Up Form">
+
+  <!-- TWITTER / X CARD -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Intro Sign Up Form | Frontend Mentor Practice Project">
+  <meta name="twitter:description" content="A responsive sign-up form component built with HTML and Tailwind CSS.">
+  <meta name="twitter:image" content="https://intro-component-with-signup-form-ma-theta.vercel.app/preview.jpg">
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <!-- THEME COLOR -->
+  <meta name="theme-color" content="#ff7a7a">
+
+  <!-- TAILWIND CSS -->
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body
+  class="min-h-screen bg-red-400 bg-[url('/src/images/bg-intro-mobile.png')] text-white  flex flex-col justify-evenly bg-contain bg-top bg-no-repeat  md:bg-[url('/src/images/bg-intro-desktop.png')] md:bg-cover">
+  <!-- MAIN CONTENT-->
+  <main class="pt-15 flex flex-col items-center justify-center gap-10 p-4 md:flex-row sm:gap-4 sm:px-8">
+    <section class="space-y-5 w-full">
+      <h1 class="text-3xl font-bold text-center">Learn to code by watching others</h1>
+      <p class="text-center">
+        See how experienced developers solve problems in real-time. Watching scripted tutorials is great. but
+        understanding how developers think in invaluable.
+      </p>
+    </section>
+    <section class="w-full flex flex-col gap-8">
+      <div class="bg-purple-700 p-4 rounded-xl w-full">
+        <p class="w-50 justify-self-center text-center sm:w-fit"><span class="font-bold">Try it free 7 days </span>then
+          $20/mo. thereafter </p>
+      </div>
+      <form class="bg-white w-full rounded-xl px-4 pt-8 pb-2 text-gray-900  grid gap-4" novalidate>
+        <div class="relative">
+          <input id="firstName" data-name="First Name" type="text" aria-label="First Name" autocomplete="given-name"
+            placeholder="First Name" class="inputField p-4 rounded border border-purple-200 w-full" required>
+        </div>
+
+        <div class="relative">
+          <input id="lastName" data-name="Last Name" type="text" aria-label="Last Name" autocomplete="family-name"
+            placeholder="Last Name" class="inputField name p-4 rounded border border-purple-200 w-full" required>
+        </div>
+
+        <div class="relative">
+          <input data-name="Email" id="email" type="text" aria-label="Email Address" autocomplete="email"
+            placeholder="Email Address" class="inputField p-4 rounded border border-purple-200 w-full" required>
+        </div>
+
+        <div class="relative">
+          <input id="password" data-name="Password" type="password" aria-label="Password" autocomplete="new-password"
+            placeholder="Password" class="inputField p-4 rounded border border-purple-200 w-full" required>
+        </div>
+
+        <div class="w-full">
+          <button id="button" type="submit"
+            class="bg-green-400 p-4 rounded text-white font-semibold tracking-widest w-full">CLAIM
+            YOUR FREE TRAIL</button>
+          <p id="successMsg" class="text-green-400 text-center hidden">Congratulation! Your form submited successfully.
+          </p>
+          <p class="px-10 py-2 text-gray-300 text-center sm:py-2">By clicking the button, you are agreeing to our <a
+              href="#" class="text-red-300">Terms and Services</a></p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-center p-4">
+    Challenge by <a class="text-purple-900 hover:text-white" href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a class="text-purple-900 hover:text-white" href="https://github.com/Anees-ul-rehman-1">Anees Ul Rehman</a>.
+  </footer>
+
+  <!-- SCRIPT TAGS -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

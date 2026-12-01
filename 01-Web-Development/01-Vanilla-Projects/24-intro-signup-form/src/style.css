@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    /* PRIMARY */
+    --color-red-400: hsl(0 100% 74%);
+    --color-green-400: hsl(154 59% 51%);
+
+    /* ACCENT */
+    --color-purple-700: hsl(248 32% 49%);
+
+    /* NEUTRAL */
+    --color-gray-900: hsl(249 10% 26%);
+    --color-purple-350: hsl(246 25% 77%);
+
+    /* FONT */
+    --font-poppins: "Poppins", sans-serif;
+
+    /* BG IMAGE */
+    --background-image-intro: url("/src/images/bg-ingro-mobile.png");
+}

@@ -1,0 +1,394 @@
+:root {
+    /* ───────── Background ───────── */
+    --bg-primary: #F5F5F5;
+    --bg-secondary: #FFFFFF;
+
+    /* ───────── Brand ───────── */
+    --primary: #003B95;
+    --primary-hover: #002F78;
+
+
+    /* ───────── Text ───────── */
+    --text-primary: #171717;
+    --text-secondary: #666666;
+    --text-muted: #999999;
+    --text-white: #FFFFFF;
+
+    /* ───────── Borders ───────── */
+    --border: #E2E2E2;
+    --border-dark: #C8C8C8;
+
+
+    --danger: #FF4F5E;
+    --danger-light: #FFE8EA;
+
+    --button-primary: #0075FF;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* pageLoader */
+.pageLoader {
+    position: fixed;
+    inset: 0;
+    background-color: var(--bg-primary);
+    z-index: 1;
+    display: grid;
+    place-items: center;
+}
+
+.closePageLoader {
+    display: none;
+}
+
+.spinner {
+    width: 3rem;
+    height: 3rem;
+    border: 1px solid var(--text-muted);
+    border-top: 5px solid #002F78;
+    border-radius: 50%;
+    animation: spinner 1s linear infinite;
+}
+
+.stack {
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-secondary);
+}
+
+/* app layout */
+main {
+    position: relative;
+    width: 100%;
+}
+
+.appLayout {
+    display: flex;
+    width: 100%;
+    position: relative;
+}
+
+.appMainPage {
+    width: 100%;
+}
+
+/* sidebar styling and menuicon styling  */
+nav {
+    position: absolute;
+    top: 2rem;
+    left: 1rem;
+    color: var(--bg-primary);
+    z-index: 4;
+}
+
+aside {
+    width: min(50%, 20rem);
+    background-color: var(--bg-primary);
+    min-height: 100vh;
+    height: fit-content;
+    gap: 1.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    transform: translateX(-350px);
+    transition: .4s ease;
+    width: 0;
+}
+
+.sidebarShow {
+    transform: translateX(0);
+    width: 20rem;
+}
+
+.sidebarContent {
+    margin-top: clamp(5rem, 7vw, 8rem);
+    padding-inline: clamp(.5rem, 5vw, 1.5rem);
+}
+
+.sidebarTitle {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    line-height: 1;
+}
+
+.sidebarButtons {
+    align-items: flex-start;
+}
+
+.sidebarButtons>div {
+    padding-inline: clamp(.5rem, 5vw, 1.5rem);
+    border-bottom: 1px solid var(--border);
+    padding-block: 1rem;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.sidebarButtons>div:hover {
+    background-color: var(--bg-secondary);
+}
+
+.itemsCount {
+    color: var(--text-muted);
+    font-size: clamp(.5rem, 3vw, 1rem);
+}
+
+.btn {
+    font-size: clamp(1rem, 5vw, 1.5rem);
+    background-color: transparent;
+    border: none;
+}
+
+/* header div styling  */
+.headingSection {
+    justify-content: end;
+    padding-inline: clamp(1rem, 10vw, 5rem);
+    padding-block: 2rem;
+    background-color: var(--primary);
+    color: var(--text-white);
+    height: 13rem;
+    border-radius: 0 0 6rem;
+    width: 100%;
+}
+
+.heading {
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+/* add task div  */
+#addItem {
+    color: var(--border-dark);
+    border: none;
+    background-color: transparent;
+}
+
+#addItem:hover {
+    background-color: var(--primary-hover);
+}
+
+#addBtn {
+    border-color: var(--border-dark);
+    color: var(--border-dark);
+    font-size: 1rem;
+}
+
+/* tasks div styling  */
+.tasks {
+    margin-top: clamp(1rem, 5vw, 3rem);
+}
+
+.taskSection {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: .5rem;
+    padding-inline: clamp(1rem, 10vw, 5rem);
+    padding-block: 1rem;
+}
+
+.taskSection:hover {
+    background-color: var(--bg-primary);
+}
+
+.textContent {
+    text-align: start;
+}
+
+.taskHeading {
+    font-size: clamp(1rem, 5vw, 1.5rem);
+}
+
+.taskDetails {
+    color: var(--text-muted);
+    font-size: clamp(.8rem, 2vw, 1rem);
+}
+
+.importantTask[type="checkbox"] {
+    border: 2px solid var(--danger);
+}
+
+.importantTask {
+    color: var(--danger);
+}
+
+/* .taskCategory { */
+.taskStatus {
+    display: grid;
+    place-items: center;
+    font-size: 1rem;
+    width: 30px;
+    height: 30px;
+    border: 1px solid var(--border-dark);
+    background: transparent;
+}
+
+.taskCompleted {
+    text-decoration: line-through;
+}
+
+.taskAction {
+    position: relative;
+    display: flex;
+    gap: .5rem;
+}
+
+input[type='checkbox'] {
+    border: 2px solid var(--text-muted);
+    border-radius: 2px;
+    display: grid;
+    place-content: center;
+    appearance: none;
+    -webkit-appearance: none;
+    width: 30px;
+    height: 30px;
+}
+
+input[type='checkbox']:checked {
+    background-color: var(--button-primary);
+    border-color: var(--button-primary);
+}
+
+input[type='checkbox']:checked::after {
+    content: '✔';
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.collectData>input[type='checkbox'] {
+    width: 15px;
+    height: 15px;
+}
+
+.collectData>input[type='checkbox']:checked::after {
+    content: '✔';
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1;
+}
+
+/* task stteing popup box  */
+.setting {
+    display: none;
+    width: 8rem;
+    height: fit-content;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: var(--bg-secondary);
+    z-index: 10;
+}
+
+.settingBtn {
+    padding: .1rem .8rem;
+    font-size: 1rem;
+    background-color: transparent;
+    border: none;
+    text-align: start;
+}
+
+.settingBtn:hover {
+    background-color: var(--bg-primary);
+}
+
+.settingOpen {
+    display: flex;
+}
+
+/* add item form box  */
+.newItemForm {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.showFormBox {
+    display: flex;
+}
+
+.formBox {
+    display: grid;
+    gap: .4rem;
+    padding-inline: 2rem;
+    padding-bottom: 2rem;
+    background-color: var(--bg-secondary);
+    border: 1px solid;
+    width: 400px;
+}
+
+.formHeader {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    height: 10rem;
+    background-color: var(--primary);
+    border-radius: 0 0 8rem 8rem;
+    margin-bottom: 1rem;
+}
+
+.formHeading {
+    color: var(--bg-primary);
+}
+
+.collectData {
+    width: 100%;
+    padding-block: .5rem;
+    padding-inline: 1rem;
+    color: var(--text-muted);
+    border: 1px solid var(--text-muted);
+    border-radius: .5rem;
+}
+
+.importantBox {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.formBtn {
+    border: none;
+    background-color: transparent;
+    padding: .5rem;
+    padding-inline: 1rem;
+    font-weight: 600;
+}
+
+.cancelForm {
+    box-shadow: 0 0 1px var(--button-primary);
+}
+
+.addForm {
+    background-color: var(--button-primary);
+    color: white;
+}
+
+.formActions {
+    margin-top: .5rem;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+
+@keyframes spinner {
+    100% {
+        rotate: 360deg;
+    }
+}

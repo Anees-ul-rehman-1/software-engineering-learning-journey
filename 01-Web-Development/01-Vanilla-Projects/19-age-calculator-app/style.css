@@ -1,0 +1,359 @@
+:root {
+    /* fonts */
+    --font-primary: 'Poppins', sans-serif;
+    --font-number: 'Roboto Mono', monospace;
+
+    /* Background */
+    --bg-primary: #F8FAFC;
+    --bg-secondary: #FFFFFF;
+    --bg-tertiary: #F1F7FF;
+
+    /* Brand */
+    --primary: #2870F8;
+    --primary-hover: #1860E8;
+    --primary-light: #E0ECFF;
+
+    /* Text */
+    --text-primary: #14213D;
+    --text-secondary: #64748B;
+    --text-muted: #94A3B8;
+
+    /* Borders */
+    --border: #DCE7F5;
+    --border-focus: #2870F8;
+
+    /* Result Colors */
+    --years: #2870F8;
+    --years-light: #E8F1FF;
+
+    --months: #16A36A;
+    --months-light: #E8F8F1;
+
+    --days: #7C2BEF;
+    --days-light: #F2E9FF;
+
+    /* Status */
+    --success: #16A36A;
+    --success-light: #E8F8F1;
+
+    --danger: #DC3545;
+    --danger-light: #FDEBEC;
+
+    /* Extra */
+    --white: #FFFFFF;
+    --shadow: rgba(20, 33, 61, 0.08);
+}
+
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* pageLoader styling */
+.pageLoader {
+    position: fixed;
+    inset: 0;
+    background-color: var(--bg-primary);
+    z-index: 999;
+}
+
+.pageLoader.hide {
+    display: none;
+}
+
+.spinner {
+    width: 4rem;
+    aspect-ratio: 1;
+    border-radius: 100%;
+    border-top: 5px solid var(--years);
+    animation: spinner 1s linear infinite;
+}
+
+/* body styling */
+body {
+    width: 100%;
+    font-family: var(--font-primary);
+    background-color: var(--bg-primary);
+    color: var(--text-secondary);
+}
+
+.noScroll {
+    overflow: hidden;
+}
+
+.stack {
+    display: flex;
+    flex-direction: column;
+}
+
+.stackRow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    margin: clamp(2rem, 5vw, 4rem);
+    justify-self: center;
+    width: min(100% - 5rem, 70rem);
+    gap: clamp(1rem, 5vw, 2rem);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    overflow: hidden;
+    background-color: var(--bg-secondary);
+}
+
+
+/* hero section styling */
+.hero {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--bg-tertiary);
+    padding: clamp(1rem, 5vw, 2rem);
+}
+
+.circles {
+    position: absolute;
+    width: clamp(12rem, 20vw, 22rem);
+    aspect-ratio: 1;
+    border-radius: 100%;
+    background-color: var(--primary-light);
+}
+
+.topCircle {
+    top: -5rem;
+    left: -5rem;
+}
+
+.bottomCircle {
+    right: -5rem;
+    bottom: -5rem;
+}
+
+.heroContent {
+    align-items: flex-start;
+    position: inherit;
+    gap: clamp(.1rem, 1vw, 1rem);
+}
+
+.textContent {
+    gap: clamp(.2rem, 1vw, 1rem);
+}
+
+.heading {
+    line-height: 1;
+    color: var(--text-primary);
+}
+
+h1 {
+    font-size: clamp(1.5rem, 5vw, 3rem);
+}
+
+h2 {
+    font-size: clamp(1.2rem, 2vw, 2rem);
+}
+
+p {
+    font-size: clamp(.8rem, 2vw, 1rem);
+}
+
+.logo {
+    width: clamp(5rem, 10vw, 15rem);
+    aspect-ratio: 1;
+}
+
+h1>span {
+    color: var(--border-focus);
+}
+
+.heroContent p {
+    max-width: 25rem;
+}
+
+/* calculator body styling */
+.calculator {
+    width: calc(100% - clamp(2rem, 10vw, 5rem));
+    align-self: center;
+    gap: clamp(1rem, 5vw, 2rem);
+}
+
+.calcBox {
+    padding: clamp(1rem, 5vw, 1.5rem);
+    border-radius: .5rem;
+    gap: clamp(.5rem, 2.5vw, 2rem);
+}
+
+.calcInputBox {
+    border: 1px solid var(--border);
+}
+
+.iconHeading {
+    display: flex;
+    gap: clamp(.5rem, 5vw, 1rem);
+}
+
+.iconHeading>svg {
+    color: var(--primary);
+}
+
+.dateFields {
+    gap: clamp(.5rem, 2.5vw, 2rem);
+}
+
+.field {
+    gap: 0.2rem;
+    flex-grow: 1;
+}
+
+label {
+    font-size: .8rem;
+    margin-left: .5rem;
+    color: var(--text-muted);
+}
+
+input {
+    padding-block: clamp(.5rem, 5vw, .7rem);
+    padding-inline: clamp(.5rem, 1vw, 1rem);
+    border-radius: .5rem;
+    border: 2px solid var(--border);
+    outline: none;
+}
+
+.calcBtn {
+    background-color: var(--primary);
+    border: none;
+    padding: .5rem;
+    border-radius: .5rem;
+    color: var(--bg-primary);
+    font-weight: 600;
+    font-size: clamp(1rem, 5vw, 1.5rem);
+    gap: 1rem;
+}
+
+/* calculator result box styling */
+.calcResultBox {
+    background-color: var(--bg-tertiary);
+    margin-bottom: 2rem;
+}
+
+.resHeader {
+    align-items: center;
+    gap: clamp(.5rem, 2.5vw, .8rem);
+}
+
+.profileIcon {
+    border-radius: 100%;
+    width: 4rem;
+    aspect-ratio: 1;
+    background-color: var(--primary-light);
+}
+
+.profileIcon>svg {
+    width: fit-content;
+    height: 2.5rem;
+    stroke-width: 0;
+    fill: #1860E8;
+    border: none;
+    /* color: var(--primary-hover); */
+}
+
+.resultBoxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.resbox {
+    justify-content: center;
+    align-items: center;
+    padding-block: clamp(.5rem, 5vw, 1rem);
+    min-width: 12rem;
+    flex-grow: 1;
+    border-radius: .3rem;
+}
+
+.yearBox {
+    border: 1px solid var(--primary-light);
+    background-color: var(--years-light);
+}
+
+.monthBox {
+    border: 1px solid #cdfbe7;
+    background-color: var(--months-light);
+}
+
+.dayBox {
+    border: 1px solid #ebddff;
+    background-color: var(--days-light);
+}
+
+.resIcon {
+    width: 3rem;
+    aspect-ratio: 1;
+    border-radius: 100%;
+}
+
+.yearIcon {
+    background-color: var(--primary-light);
+    color: var(--primary);
+}
+
+.monthIcon {
+    background-color: #cdfbe7;
+    color: var(--months);
+}
+
+.dayIcon {
+    background-color: #ebddff;
+    color: var(--days);
+}
+
+.resultNum {
+    color: var(--text-primary);
+    font-size: clamp(1rem, 5vw, 2rem);
+    font-weight: 800;
+}
+
+.yearsNum {
+    color: var(--years);
+}
+
+.monthsNum {
+    color: var(--months);
+}
+
+.daysNum {
+    color: var(--days);
+}
+
+/* footer styling */
+footer {
+    padding: 1rem;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+footer a {
+    color: var(--text-muted);
+}
+
+/* js generated html styling */
+.err {
+    color: var(--danger);
+}
+
+/* spinner Animation */
+@keyframes spinner {
+    100% {
+        rotate: 360deg;
+    }
+}
+
+/* responsivenes media query */
+@media (min-width: 768px) {
+    .dateFields {
+        flex-direction: row;
+    }
+}

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!----- SEO Primary Tags ----->
+    <title>To-Do List App | Task Manager</title>
+    <meta name="title" content="To-Do List App | Task Manager">
+    <meta name="description"
+        content="A simple and interactive To-Do List App for adding, managing, and deleting daily tasks.">
+    <meta name="keywords"
+        content="To-Do List, To-Do App, Task Manager, Task List, JavaScript To-Do App, JavaScript Project">
+    <meta name="author" content="Anees Ul Rehman">
+
+    <!----- Open Graph / Facebook / LinkedIn ----->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.github.com/Anees-ul-rehman-1">
+    <meta property="og:title" content="To-Do List App | Task Manager">
+    <meta property="og:description"
+        content="A simple and interactive To-Do List App for adding, managing, and deleting daily tasks.">
+    <meta property="og:image" content="https://www.github.com/Anees-ul-rehman-1/preview-image.png">
+
+    <!----- Twitter / X Preview Card ----->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="To-Do List App | Task Manager">
+    <meta name="twitter:description"
+        content="A simple and interactive To-Do List App for adding, managing, and deleting daily tasks.">
+    <meta name="twitter:image" content="https://www.github.com/Anees-ul-rehman-1/preview-image.png">
+
+    <!----- Favicon ----->
+    <link rel="icon" type="image/png" href="images/logo1.png">
+
+    <!----- Font Family Setup ----->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!----- CSS File ----->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="pageLoader">
+        <div class="spinner"></div>
+    </div>
+    <header>
+        <nav class="menuIcon">
+            <i class="menuIcon" data-lucide="menu"></i>
+        </nav>
+    </header>
+    <div class="appLayout">
+        <aside class="stack">
+            <div class="sidebarContent">
+                <strong class="sidebarTitle">All lists</strong>
+                <p class="itemsCount">7 categories</p>
+            </div>
+            <div class="sidebarButtons stack">
+                <div data-category="All Tasks" class="stack btnList">
+                    <button id="allTasksList" class="btn">
+                        All tasks
+                    </button>
+                    <span class="itemsCount">0 items</span>
+                </div>
+                <div data-category="Today" class="stack btnList">
+                    <button id="todayList" class="btn">
+                        Today
+                    </button>
+                    <span class="itemsCount">0 items</span>
+                </div>
+                <div data-category="Fun" class="stack btnList">
+                    <button id="funList" class="btn">
+                        Fun
+                    </button>
+                    <span class="itemsCount">0 items</span>
+                </div>
+                <div data-category="Work" class="stack btnList">
+                    <button id="workList" class="btn">
+                        Work
+                    </button>
+                    <span class="itemsCount">0 items</span>
+                </div>
+                <div data-category="This Week" class="stack btnList">
+                    <button id="thisWeekList" class="btn">
+                        This week
+                    </button>
+                    <span class="itemsCount">0 items</span>
+                </div>
+                <div data-category="This Month" class="stack btnList">
+                    <button id="thisMonthList" class="btn">
+                        This Month
+                    </button>
+                    <span class="itemsCount">0 items</span>
+                </div>
+                <div data-category="Home" class="stack btnList">
+                    <button class="btn">Home</button>
+                    <span class="itemsCount">0 item</span>
+                </div>
+            </div>
+        </aside>
+        <main>
+            <section class="appMainPage">
+                <div class="headingSection stack">
+                    <h1 class="heading pageTitle">All Tasks</h1>
+                    <span class="itemsCount pageItem">0 of 0 Item</span>
+                </div>
+                <div class="tasks">
+                    <button id="addItem" class="taskSection">
+                        <div class="textContent stack">
+                            <h2 class="taskHeading">Add a new item</h2>
+                            <span class="taskTime taskDetails">Date and time</span>
+                            <span class="taskCategory taskDetails">Category</span>
+                        </div>
+                        <div class="taskStatus">+</div>
+                    </button>
+                    <div id="taskList"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- newitem form  -->
+    <div class="newItemForm">
+        <form class="formBox">
+            <div class="formHeader">
+                <h2 class="formHeading">Add Item Here</h2>
+            </div>
+            <div>
+                <textarea name="description" class="collectData" id="newItemDes" placeholder="add description here"
+                    rows="3" required></textarea>
+            </div>
+            <div>
+                <select name="category" class="formCategory collectData" required>
+                    <option value="" selected disabled>Category</option>
+                    <option value="Today">Today</option>
+                    <option value="This Week">This week</option>
+                    <option value="This Month">This Month</option>
+                    <option value="Work">Work</option>
+                    <option value="Home">Home</option>
+                    <option value="Fun">Fun</option>
+                </select>
+            </div>
+            <div>
+                <input name="date" class="formDate collectData" type="date" required>
+            </div>
+            <div>
+                <input name="time" class="formTime collectData" type="time" required>
+            </div>
+            <div class="collectData importantBox">
+                <label for="important">Important?</label>
+                <input id="important" name="important" type="checkbox">
+            </div>
+            <div class="formActions">
+                <button type="button" class="formBtn cancelForm" aria-label="cancel adding new item">Cancel</button>
+                <button type="submit" class="formBtn addForm" aria-label="add item">Done</button>
+            </div>
+        </form>
+    </div>
+
+    <!----- lucide icon  script files-->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!----- My JS file for interactivity-->
+    <script src="script.js"></script>
+    <!-----  calling lucide icon function to create the icons-->
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

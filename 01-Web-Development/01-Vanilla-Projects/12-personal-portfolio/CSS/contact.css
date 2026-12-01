@@ -1,0 +1,117 @@
+@font-face {
+    font-family: "logo font";
+    src: url(/assets/rockybilly/Rockybilly.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+
+body{
+    background-color: #F7F7F7;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+}
+
+/* hero styling  */
+.hero-container{
+    display: flex;
+    justify-content: space-between;
+    padding: 10pc;
+    gap: 5pc;
+    position: relative;
+}
+
+/* left section styling  */
+.hero-left-section{
+    width: 40%;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+h3{
+    font-size: 2pc;
+    font-weight: 800;
+    margin-bottom: .5pc;
+}
+
+.bio{
+    color: grey;
+    line-height: 1;
+    margin-bottom: 3pc;
+}
+
+.collect-data{
+    padding: 1pc;
+    border-radius: 1pc;
+    box-shadow: 0 0 10px 0 #f3e4c3;
+     
+    margin: .3pc 0 1pc 0 ;
+    border: none;
+    outline: none;
+    width: 100%;
+}
+
+button{
+    padding: 10px;
+    width: 6pc;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 1pc;
+    background-color: #FDC435;
+    box-shadow: 0 0 10px #FDC435;
+    transition: 0.3s ease;
+}
+
+button:hover{
+    transform: translateY(-3px) scale(1.01);
+    box-shadow: 0 0 100px 0 #FDC435;
+}
+
+/* right section styling  */
+.hero-right-section{
+    position: sticky;
+    top: 20px;
+    align-self: flex-start;
+    width: 60%;
+}
+
+.resource-boxes{
+    align-items: center;
+    gap: 1pc;
+}
+
+.resources-box{
+    margin-top: 2pc;
+    
+    display: flex;
+    gap: 1pc;
+    padding: 1pc;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 1pc;
+}
+
+.icon{
+    color: black;
+    font-size: 3pc;
+    padding: 10px;
+}
+
+
+.title{
+    font-size: 1.2pc;
+    font-weight: 800;
+    margin-bottom: 1pc;
+}
+
+.resource-bio{
+    color: grey;
+}

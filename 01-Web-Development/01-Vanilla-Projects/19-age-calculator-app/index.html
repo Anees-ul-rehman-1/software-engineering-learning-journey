@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===========================
+        SEO Primary tags            
+        ============================ -->
+    <title>Age Calculator | Calculate Your Exact Age</title>
+    <meta name="description"
+        content="Calculate your exact age in years, months, and days with this simple, fast, and accurate Age Calculator.">
+    <meta name="keywords"
+        content="age calculator, calculate age, exact age calculator, date of birth calculator, age in years months days">
+    <meta name="author" content="Anees Ul Rehman">
+    <meta name="robots" content="index, follow">
+
+    <!-- ==============================
+         Open Graph — Facebook / LinkedIn
+    ============================== -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://age-calculator-one-drab.vercel.app/">
+    <meta property="og:title" content="Age Calculator | Calculate Your Exact Age">
+    <meta property="og:description"
+        content="Calculate your exact age in years, months, and days with a simple and modern Age Calculator.">
+    <meta property="og:image" content="https://age-calculator-one-drab.vercel.app/images/previewImage.png">
+
+    <!-- ==============================
+         Twitter / X Card
+    ============================== -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Age Calculator | Calculate Your Exact Age">
+    <meta name="twitter:description"
+        content="Calculate your exact age in years, months, and days with a simple and modern Age Calculator.">
+    <meta name="twitter:image" content="https://age-calculator-one-drab.vercel.app/images/previewImage.png">
+
+    <!-- ==============================
+         Favicon
+    ============================== -->
+    <link rel="icon" type="image/webP" href="images/logo.webP">
+    <meta name="theme-color" content="#2870F8">
+
+    <!-- ==============================
+         Font Family Setup
+    ============================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto+Mono:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- ==============================
+         CSS File
+    ============================== -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="noScroll">
+    <!-----  Spinner  ----->
+    <div class="pageLoader stackRow">
+        <div class="spinner"></div>
+    </div>
+    <!-----  main content  ----->
+    <main class="stack">
+        <!-----  Hero Content  ----->
+        <section class="hero stackRow">
+            <!-----  Hero bg circles  ----->
+            <div class="circles topCircle"></div>
+            <div class="circles bottomCircle"></div>
+            <!-----  Hero content  ----->
+            <div class="heroContent stackRow">
+                <div>
+                    <img class="logo" src="images/logo.webP" alt="Logo Image">
+                </div>
+                <div class="textContent stack">
+                    <h1 class="heading">Age <span>Calculator</span></h1>
+                    <p>Calculate your exact age in years, months and days, Simple, fast and accurate.</p>
+                </div>
+            </div>
+        </section>
+        <!-----  Calculator body  ----->
+        <section class="calculator stack">
+            <!-----  calculator input box  ----->
+            <div class="calcInputBox calcBox stack">
+                <div class="iconHeading">
+                    <i data-lucide="calendar"></i>
+                    <div class="textContent">
+                        <h2 class="heading">Date of Birth</h2>
+                        <p>Select your date of birth to calculate age.</p>
+                    </div>
+                </div>
+                <div class="dateFields stack">
+                    <div class="field monthField stack">
+                        <input type="text" id="month" list="months" placeholder="Enter Month" required>
+                        <datalist id="months"></datalist>
+                        <label for="month">Month</label>
+                    </div>
+                    <div class="field dayField stack">
+                        <input type="text" id="day" list="days" placeholder="Enter Day" required>
+                        <datalist id="days"></datalist>
+                        <label for="day">Day</label>
+                    </div>
+                    <div class="field stack">
+                        <input type="text" id="year" list="years" placeholder="Enter Year" required>
+                        <datalist id="years"></datalist>
+                        <label for="year">Year</label>
+                    </div>
+                </div>
+                <button type="button" class="calcBtn stackRow" aria-label="Calculate age">
+                    <i data-lucide="calculator"></i>
+                    Calculate Age
+                </button>
+            </div>
+            <!-----  calculator result box  ----->
+            <div class="calcResultBox calcBox stack">
+                <div class="resHeader stack">
+                    <div class="profileIcon stackRow">
+                        <i data-lucide="user"></i>
+                    </div>
+                    <h3 class="heading">Your Age</h3>
+                </div>
+                <div class="resultBoxes stackRow">
+                    <div class="resbox yearBox stack">
+                        <div class="resIcon yearIcon stackRow">
+                            <i data-lucide="calendar"></i>
+                        </div>
+                        <span class="resultNum yearsNum">-</span>
+                        <span>Years</span>
+                    </div>
+                    <div class="resbox monthBox stack">
+                        <div class="resIcon monthIcon stackRow">
+                            <i data-lucide="calendar"></i>
+                        </div>
+                        <span class="resultNum monthsNum">-</span>
+                        <span>Months</span>
+                    </div>
+                    <div class="resbox dayBox stack">
+                        <div class="resIcon dayIcon stackRow">
+                            <i data-lucide="calendar"></i>
+                        </div>
+                        <span class="resultNum daysNum">-</span>
+                        <span>Days</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-----  footer content  ----->
+    <footer>
+        <p>&#11834; &nbsp;&nbsp;Age Calculator &mdash; Made with &#128153; by <a href="https://github.com/Anees-ul-rehman-1">Anees Ul Rehman</a></p>
+    </footer>
+    <!-----  JavaScript files  ----->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script> lucide.createIcons(); </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.5;
+    background-color: #D6E1F0;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 90vh;
+}
+
+section {
+    width: min(100% - 2rem, 20rem);
+    padding: 1rem;
+    background-color: #FFFFFF;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(.5rem, 5vw,1rem);
+    box-shadow: 0 10px 100px 0 grey;
+    transition: 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+
+.sub-container {
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+    padding: clamp(.5rem, 1vw, 1rem);
+}
+
+.QR-Image {
+    display: block;
+    width: 100%;
+    border-radius: 1rem;
+}
+
+.heading {
+    text-align: center;
+    font-size: clamp(.5rem, 5vw, 1rem);
+    font-weight: 800;
+}
+
+.bio {
+    text-align: center;
+    line-height: 1.3;
+    font-size: .9em;
+    color: grey;
+}
+
+footer{
+    text-align: center;
+}

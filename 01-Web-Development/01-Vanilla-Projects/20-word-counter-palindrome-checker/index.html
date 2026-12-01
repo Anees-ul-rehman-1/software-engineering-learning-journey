@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ==============================
+     SEO PRIMARY META TAGS
+    =============================== -->
+    <title>Word Counter &amp; Palindrome Checker | Text Tools</title>
+    <meta name="title" content="Word Counter &amp; Palindrome Checker | Text Tools">
+    <meta name="description"
+        content="Count characters, words, sentences, and spaces, or check whether a text is a palindrome with our fast and easy-to-use text tools.">
+    <meta name="author" content="Anees Ul Rehman">
+    <meta name="keywords"
+        content="word counter, palindrome checker, text counter, character counter, word count, palindrome">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="http://word-counter-palindrome-checker.vercel.app/">
+
+    <!-- ==============================
+     OPEN GRAPH
+     Facebook / LinkedIn / Social Sharing
+    =============================== -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://word-counter-palindrome-checker.vercel.app/">
+    <meta property="og:title" content="Word Counter &amp; Palindrome Checker | Text Tools">
+    <meta property="og:description"
+        content="Count words, characters, sentences, and spaces, or check text for palindromes with this simple and powerful text utility.">
+    <meta property="og:image" content="http://word-counter-palindrome-checker.vercel.app/images/preview.png">
+    <meta property="og:site_name" content="Text Tools">
+
+    <!-- ==============================
+     TWITTER / X CARD
+    =============================== -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Word Counter &amp; Palindrome Checker | Text Tools">
+    <meta name="twitter:description"
+        content="Count words, characters, sentences, and spaces, or check whether your text is a palindrome.">
+    <meta name="twitter:image" content="http://word-counter-palindrome-checker.vercel.app/images/preview.png">
+
+    <!-- ==============================
+     FAVICON
+    =============================== -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <meta name="theme-color" content="#0B172D">
+
+    <!-- ==============================
+     FONT FAMILY
+     Using Inter for a clean UI
+    =============================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ==============================
+     CSS
+    =============================== -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="noScroll">
+    <!----- PageLoader Spinner  ----->
+    <div class="pageLoader stackRow">
+        <div class="spinner"></div>
+    </div>
+    <!-----  Header content  ----->
+    <header>
+        <nav class="stackRow">
+            <div class="logoSection stackRow">
+                <i data-lucide="layout-grid"></i>
+                <div class="logoContent">
+                    <span>Text Tools</span>
+                </div>
+            </div>
+            <p>Simple Tools &bull; Better Productivity</p>
+        </nav>
+    </header>
+    <!-----  Main content  ----->
+    <main class="stack">
+        <!-----  Intro Section  ----->
+        <section class="introSection stack">
+            <h1>Word Counter & <span class="blueAccent">Palindrome</span> <span class="purpleAccent">Checker</span></h1>
+            <p>Count your text statistic or check if a string is a palindrome Fast, simple and easy to use!</p>
+        </section>
+        <!----- App tools section  ----->
+        <section class="appBody stackRow">
+            <div class="wordCounter box stack">
+                <div class="iconHeading">
+                    <div class="iconWord bodyIcon stackRow">
+                        <i data-lucide="file-text"></i>
+                    </div>
+                    <div>
+                        <h2>Word Counter</h2>
+                        <p>Get instant statistics about your text.</p>
+                    </div>
+                </div>
+                <textarea class="wordTextarea" name="wordCounterTextarea" aria-label="wordCounter textarea"
+                    placeholder="Type or paste your text here..."></textarea>
+                <div class="resultBoxes stackRow">
+                    <div class="resBox stack">
+                        <div class="charIcon resIcon stackRow">
+                            <i data-lucide="type-outline"></i>
+                        </div>
+                        <span>Characters</span>
+                        <span class="resNum totalChar">-</span>
+                    </div>
+                    <div class="resBox stack">
+                        <div class="wordIcon resIcon stackRow">
+                            <i data-lucide="text-quote"></i>
+                        </div>
+                        <span>Words</span>
+                        <span class="resNum totalWords">-</span>
+                    </div>
+                    <div class="resBox stack">
+                        <div class="sentIcon resIcon stackRow">
+                            <i data-lucide="message-circle-more"></i>
+                        </div>
+                        <span>Sentences</span>
+                        <span class="resNum totalSent">-</span>
+                    </div>
+                    <div class="resBox stack">
+                        <div class="spaceIcon resIcon stackRow">
+                            <i data-lucide="space"></i>
+                        </div>
+                        <span>Spaces</span>
+                        <span class="resNum totalSpace">-</span>
+                    </div>
+                </div>
+            </div>
+            <div class="palindromeChecker box stack">
+                <div class="iconHeading">
+                    <div class="charIcon bodyIcon stackRow">
+                        <i data-lucide="refresh-ccw"></i>
+                    </div>
+                    <div>
+                        <h2>Palindrome Checker</h2>
+                        <p>Check if a string is a palindrome.</p>
+                    </div>
+                </div>
+                <div class="ModeButtons">
+                    <button class="wholeMode modeBtn" aria-label="Whole text mode">Whole Text</button>
+                    <button class="wordMode modeBtn activeMode" aria-label="Word mode">Extract Words</button>
+                </div>
+                <textarea class="palindromeTextarea" name="palindromeTextarea" aria-label="palindrome textarea"
+                    placeholder="Type or paste a paragraph to scan for palindrome words..."></textarea>
+                <button id="checkBtn" class="stackRow" type="button" aria-label="Palindrome check button">
+                    <i data-lucide="search"></i>
+                    Check Palindrome
+                </button>
+                <div class="palindromeResult stack">
+                    <i data-lucide="circle-check-big"></i>
+                    <p>Result will appear here...</p>
+                </div>
+            </div>
+        </section>
+        <!----- How it works section  ----->
+        <section class="howItWorks box stack">
+            <div class="hintHeading stackRow">
+                <div class="resIcon hintIcon stackRow">
+                    <i data-lucide="lightbulb"></i>
+                </div>
+                <h3>How it works?</h3>
+            </div>
+            <div class="instructions stackRow">
+                <div>
+                    <h3>Word Counter</h3>
+                    <ul>
+                        <li>Counts characters (including spaces)</li>
+                        <li>Counts words (handles extra spaces)</li>
+                        <li>Counts sentences (based on.!?)</li>
+                        <li>Counts spaces</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Palindrome Checker</h3>
+                    <ul>
+                        <li>Reverses the string and compares</li>
+                        <li>Case-insensitive</li>
+                        <li>Ignores spaces and punctuation (in advanced mode)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-----  Footer content  ----->
+    <footer class="stackRow">
+        <p>⸺ Word Counter &amp; Palindrome Checker — Made with 💙 by <a
+                href="https://github.com/Anees-ul-rehman-1">Anees Ul Rehman</a></p>
+    </footer>
+
+    <!----- lucide Icon JavaScript library  ----->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+    <!-----  My JavaScript File  ----->
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,532 @@
+/*===== color plate =====*/
+:root {
+    /* Background */
+    --bg-primary: #F8FAFC;
+    --bg-secondary: #FFFFFF;
+    --bg-tertiary: #F1F5F9;
+
+    /* Brand */
+    --primary: #2563EB;
+    --primary-hover: #1D4ED8;
+    --primary-light: #DBEAFE;
+
+    /* Text */
+    --text-primary: #0F172A;
+    --text-secondary: #475569;
+    --text-muted: #94A3B8;
+
+    /* Borders */
+    --border: #E2E8F0;
+
+    /* Status */
+    --success: #16A34A;
+    --success-light: #DCFCE7;
+
+    --warning: #D97706;
+    --warning-light: #FEF3C7;
+
+    --danger: #DC2626;
+    --danger-light: #FEE2E2;
+    --purplish: #e9d1facd;
+    --purple: #e986de;
+
+    /* colors for card */
+    --primary-dark: #1E1B4B;
+    --secondary-accent: #D97706;
+    --table-header: #1E293B;
+    --table-row-bg: #F1F5F9;
+    --soft-border: #CBD5E1;
+    --white: #FFFFFF;
+}
+
+/*===== main content styling =====*/
+main {
+    width: calc(100% - 4rem);
+    flex: 1;
+}
+
+section.stack {
+    gap: 1rem;
+    margin: 1rem;
+}
+
+.box {
+    padding: 1rem 2rem;
+    box-shadow: 0 0px 5px var(--border);
+    background-color: var(--bg-secondary);
+}
+
+h1 {
+    color: var(--text-primary);
+    font-size: clamp(1rem, 5vw, 2rem);
+}
+
+h2 {
+    color: var(--text-primary);
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+/*===== intro section styling =====*/
+.intro {
+    background-color: var(--bg-primary);
+}
+
+/*===== student form styling =====*/
+.form {
+    display: grid;
+    gap: 1rem;
+}
+
+.studentInfo {
+    display: grid;
+    gap: 1rem
+}
+
+.collectData {
+    color: var(--text-primary);
+    gap: .5rem;
+}
+
+input {
+    padding: .5rem 1rem;
+    background-color: var(--bg-tertiary);
+    border: none;
+    border-radius: 5px;
+    outline: none;
+}
+
+.studentInfo input:focus {
+    outline: 1px solid var(--text-muted);
+    box-shadow: inset 6px 6px 10px var(--primary-light),
+        -6px -6px 10px var(--bg-secondary);
+}
+
+.icons {
+    color: var(--primary);
+}
+
+.iconHeading {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: clamp(1rem, 2vw, 2rem);
+}
+
+/*===== summary section styling =====*/
+.summary {
+    width: 100%;
+    gap: 1rem;
+}
+
+.summaryBox {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.summaryBox>div {
+    flex-grow: 1;
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    gap: .5rem;
+}
+
+/*===== summary section child styling =====*/
+.blueBox {
+    background-color: var(--primary-light);
+}
+
+.summaryBox>div>div>span {
+    font-weight: 800;
+    font-size: clamp(1rem, 5vw, 1.5rem);
+}
+
+.greenBox {
+    background-color: var(--success-light);
+}
+
+.percentIcon {
+    color: var(--success);
+}
+
+.gradeBox {
+    background-color: var(--purplish);
+}
+
+.fail {
+    background-color: var(--danger-light) !important;
+}
+
+.fResult {
+    transition: .4s ease;
+}
+
+/*===== subject dynamic table styling =====*/
+.subjectTable {
+    flex-grow: 1;
+}
+
+.gradeIcon {
+    color: var(--purple);
+}
+
+.addBtn,
+.printResult {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: clamp(10rem, 10vw, 14rem);
+    padding-block: .5rem;
+    background-color: var(--primary);
+    color: var(--bg-primary);
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+.tableContainer {
+    overflow-x: auto;
+
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+thead tr th {
+    background-color: var(--bg-tertiary);
+}
+
+th,
+td {
+    padding-block: clamp(.5rem, 5vw, 1rem);
+    padding-inline: clamp(.5rem, 2.5vw, 1rem);
+    text-align: center;
+    width: clamp(5rem, 100vw, 20rem);
+}
+
+td {
+    border-bottom: 1px solid var(--border);
+}
+
+td input {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    text-align: center;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+td input:focus {
+    outline: none;
+}
+
+.tableContainer thead>tr th:first-child {
+    border-top-left-radius: 1rem;
+}
+
+.tableContainer thead>tr th:last-child {
+    border-top-right-radius: 1rem;
+}
+
+/*===== performance section styling =====*/
+.line {
+    min-width: 15rem;
+    border-radius: 10px;
+    height: 10px;
+    background-color: var(--bg-tertiary);
+}
+
+.progressed {
+    border-radius: 10px;
+    height: 10px;
+    transition: .5s ease;
+    width: 0;
+    background-color: var(--primary-hover);
+}
+
+.overview {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.performance {
+    gap: 1rem;
+    flex-grow: 3;
+}
+
+.performanceLine {
+    gap: .5rem;
+}
+
+.marksPercentage {
+    display: flex;
+    justify-content: space-between;
+}
+
+/*===== grading table styling=====*/
+.gradingScale {
+    flex-grow: 1;
+    gap: 1rem;
+}
+
+/*===== final result box styling =====*/
+.finalResult {
+    flex-grow: 1;
+    gap: 2rem;
+}
+
+.resultCircle {
+    align-items: center;
+    justify-content: center;
+}
+
+.resultContent {
+    gap: .2rem;
+    align-items: center;
+}
+
+.resultContent>div {
+    font-size: clamp(1rem, 5vw, 1.5rem);
+    font-weight: 600;
+}
+
+.resultContent>p {
+    color: var(--success);
+}
+
+.finalRCircle {
+    background: #bbe8cc;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    width: clamp(150px, 10vw, 200px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--text-secondary);
+    margin-bottom: .5rem;
+}
+
+.finalRCircle>.totalPercentage {
+    font-weight: 800;
+    font-size: clamp(1rem, 5vw, 1.5rem);
+}
+
+.deleteIcon {
+    color: var(--danger);
+}
+
+/*===== result model card styling  =====*/
+.modalOverlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+}
+
+.modalShow {
+    display: flex;
+}
+
+.modalContent {
+    max-height: 95vh;
+    width: 90%;
+    overflow-x: clip;
+    overflow-y: auto;
+}
+
+.printableCard {
+    position: relative;
+    background-color: var(--white);
+    padding-top: 6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.modalAction {
+    position: fixed;
+    top: 0;
+    left: 2rem;
+    z-index: 9;
+}
+
+.printableCard>section {
+    margin-inline: 4rem;
+}
+
+.resultBtns {
+    background-color: var(--primary-dark);
+    color: var(--white);
+    font-weight: 600;
+    border: none;
+    padding-inline: 1rem;
+    padding-block: .5rem;
+    cursor: pointer;
+}
+
+.resultBtns:hover {
+    background-color: var(--text-secondary);
+}
+
+/* top background styling */
+.bgCorner {
+    position: absolute;
+    top: 0;
+    right: -8rem;
+    width: 20rem;
+    height: 4rem;
+    background-color: var(--primary-dark);
+
+    transform: rotate(45deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+
+}
+
+.star {
+    color: #ffffff;
+    font-size: 1.5rem;
+    color: gold;
+}
+
+.resSchoolName {
+    font-weight: 600;
+    padding-inline: 1rem;
+    border-left: 6rem solid var(--primary-dark);
+
+}
+
+.resStudentData {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+/* table styling  */
+.resTable>table {
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid var(--soft-border);
+}
+
+.restheadTr th {
+    color: var(--white);
+    background-color: var(--table-header);
+}
+
+.restheadTr>th,
+.dynamicTable>tr>td {
+    padding-block: .6rem;
+    text-align: center;
+    width: clamp(5rem, 100vw, 20rem);
+
+    border-bottom: 1px solid var(--soft-border);
+}
+
+.dynamicTable>tr:nth-child(even) {
+    background-color: var(--table-row-bg);
+}
+
+.cardFooter {
+    position: relative;
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.footerContent {
+    margin-top: 1rem;
+    gap: 3rem;
+    padding: 1rem;
+    color: var(--white);
+    background-color: var(--primary-dark);
+}
+
+.signatures {
+    display: flex;
+    padding-block-start: 2rem;
+    gap: 2rem;
+    color: var(--soft-border);
+}
+
+.schoolLogo {
+    width: clamp(10rem, 15vw, 13rem);
+    border-radius: 50%;
+}
+
+.resLogo {
+    position: absolute;
+    right: -1.4rem;
+    top: -0.5rem;
+    border-radius: 50%;
+}
+
+/*===== media Queries for responsiveness =====*/
+@media (min-width: 550px) {
+    .studentInfo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1200px) {
+    .infoSummary.stack {
+        align-items: flex-start;
+        flex-direction: row;
+    }
+
+    .summaryBox {
+        flex-wrap: nowrap;
+        gap: .5rem;
+    }
+
+}
+
+/* result card print rules  */
+@media print {
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+
+    }
+
+    body * {
+        visibility: hidden;
+    }
+
+    .modalOverlay,
+    .modalOverlay * {
+        visibility: visible;
+    }
+
+    .modalOverlay {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: auto;
+        background: none;
+        display: block !important;
+    }
+
+    .modalContent {
+        max-height: none;
+        overflow: visible;
+        width: 100%;
+    }
+
+    .noPrint {
+        display: none !important;
+    }
+}

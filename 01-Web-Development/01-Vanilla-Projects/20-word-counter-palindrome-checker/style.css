@@ -1,0 +1,401 @@
+/* app color plate */
+:root {
+  /* =========================
+     BACKGROUND COLORS
+  ========================= */
+  --color-bg-page: #0B172D;
+  --color-bg-header: #11203A;
+  --color-bg-section: #0D1B33;
+
+  /* =========================
+     BORDER COLORS
+  ========================= */
+  --color-border: #1D3255;
+  --color-border-light: #36476F;
+  --color-border-focus: #3599F7;
+
+  /* =========================
+     TEXT COLORS
+  ========================= */
+  --color-text-primary: #F6F8FB;
+  --color-text-secondary: #A7BDE0;
+  --color-err: red;
+
+  /* =========================
+     GRADIENT COLORS
+  ========================= */
+  --gradient-button: linear-gradient(90deg,
+      #CD7FF4,
+      #6D4CE3);
+
+  /* =========================
+     ICON BACKGROUNDS
+  ========================= */
+  --color-icon-blue: #3599F7;
+  --color-icon-purple: #8A51E7;
+  --color-icon-green: #22B885;
+  --color-icon-orange: #F1A953;
+
+  /* =========================
+     STATUS / CHECK COLORS
+  ========================= */
+  --color-success: #22B885;
+  --color-success-light: #61D1A8;
+}
+
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-bg-header);
+  color: var(--color-text-secondary);
+  font-family: 'Inter', sans-serif;
+}
+
+.noScroll {
+  overflow: hidden;
+}
+
+/* pageLoader styling */
+.pageLoader {
+  position: fixed;
+  inset: 0;
+  background-color: var(--color-bg-page);
+  z-index: 999;
+  transition: 0.4s ease;
+}
+
+.pageLoader.hide {
+  display: none;
+}
+
+.spinner {
+  width: 4rem;
+  aspect-ratio: 1;
+  border-top: 5px solid var(--color-border-light);
+  border-radius: 100%;
+  animation: spinner 1s linear infinite;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.stackRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* navbar styling */
+nav.stackRow {
+  padding-block: clamp(.5rem, 5vw, 1rem);
+  padding-inline: clamp(1rem, 5vw, 2rem);
+  justify-content: space-between;
+}
+
+nav.stackRow>p {
+  font-size: clamp(.3rem, 5vw, .5rem);
+}
+
+.logoSection {
+  gap: .2rem;
+  color: var(--color-text-primary);
+}
+
+.logoSection>svg {
+  width: 2rem;
+  height: 2rem;
+  fill: var(--color-text-primary);
+  stroke-width: 1;
+}
+
+.logoSection span {
+  font-weight: 800;
+}
+
+/* main content syling */
+main.stack {
+  padding: clamp(1rem, 5vw, 3rem);
+  background-color: var(--color-bg-page);
+  gap: 1rem;
+  align-items: initial;
+  justify-content: flex-start;
+}
+
+/* intro section */
+.introSection {
+  gap: .5rem;
+  text-align: center;
+}
+
+h1 {
+  color: var(--color-text-primary);
+  font-size: clamp(1rem, 5vw, 2.5rem);
+}
+
+h2 {
+  color: var(--color-text-primary);
+}
+
+h3 {
+  color: var(--color-text-primary);
+}
+
+.blueAccent {
+  color: var(--color-icon-blue);
+}
+
+.purpleAccent {
+  color: var(--color-icon-purple);
+}
+
+p {
+  line-height: 1.5;
+  font-size: clamp(.8rem, 2vw, 1rem);
+  max-width: 35rem;
+}
+
+.howItWorks,
+.appBody {
+  position: relative;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  align-self: center;
+  justify-self: center;
+  gap: 1rem;
+  width: min(100% - 1rem, 80rem);
+}
+
+.box {
+  padding-block: clamp(1rem, 5vw, 2rem);
+  padding-inline: clamp(1rem, 5vw, 2rem);
+  flex-grow: 1;
+  gap: 1rem;
+  align-items: flex-start;
+  background-color: var(--color-bg-section);
+  border-radius: .5rem;
+}
+
+.iconHeading {
+  display: flex;
+  align-items: flex-start;
+  gap: .5rem;
+}
+
+.bodyIcon {
+  width: 3rem;
+  aspect-ratio: 1;
+  border-radius: 100%;
+}
+
+.bodyIcon>svg {
+  stroke-width: 2;
+  width: 2rem;
+  height: 1.5rem;
+}
+
+.iconWord {
+  background-color: var(--color-icon-blue);
+}
+
+.palindromeResult,
+textarea {
+  width: 100%;
+  min-height: 10rem;
+  background-color: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: .5rem;
+  padding: 1rem;
+  color: var(--color-text-secondary);
+}
+
+textarea:focus {
+  outline: 1px solid var(--color-border-focus);
+}
+
+/* wordCounter result boxes styling  */
+.resultBoxes {
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.resBox {
+  flex-grow: 1;
+  gap: .5rem;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+}
+
+.resIcon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 100%;
+}
+
+.resIcon>svg {
+  stroke-width: 3;
+}
+
+.charIcon {
+  background-color: var(--color-icon-purple);
+}
+
+.wordIcon {
+  background-color: var(--color-icon-green);
+}
+
+.sentIcon {
+  background-color: var(--color-icon-orange);
+}
+
+.spaceIcon {
+  background-color: var(--color-icon-blue);
+}
+
+.resNum {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.totalChar {
+  color: var(--color-icon-purple);
+}
+
+.totalWords {
+  color: var(--color-icon-green);
+}
+
+.totalSent {
+  color: var(--color-icon-orange);
+}
+
+.totalSpace {
+  color: var(--color-icon-blue);
+}
+
+#checkBtn {
+  border: none;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+  background: var(--gradient-button);
+  border-radius: .5rem;
+  gap: 1rem;
+  padding: .7rem;
+  width: 100%;
+}
+
+.modeBtn {
+  padding: .3rem 1rem;
+  background-color: transparent;
+  border: 1px solid var(--color-border-focus);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--color-text-primary);
+}
+
+.modeBtn:hover {
+  background-color: var(--color-border-light);
+
+}
+
+.activeMode {
+  background: var(--gradient-button);
+}
+
+.muted {
+  background-color: var(--color-border);
+}
+
+/* how it works section  */
+.howItWorks {
+  justify-content: flex-start;
+}
+
+.hintHeading {
+  gap: 1rem;
+}
+
+.hintIcon {
+  position: relative;
+  background-color: var(--color-border);
+}
+
+.instructions {
+  gap: 3rem;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+ul {
+  padding-inline: 2rem;
+  margin-top: 1rem;
+}
+
+li {
+  line-height: 1.5;
+}
+
+/* footer styling */
+footer {
+  padding: 1rem;
+}
+
+footer>p {
+  max-width: fit-content;
+  text-align: center;
+}
+
+p>a {
+  color: var(--color-icon-purple);
+}
+
+/* Js generated html styling */
+.strIsPalindrome,
+.palindromeFound {
+  font-weight: 600;
+  color: var(--color-success);
+}
+
+.notFound,
+.withoutText {
+  font-weight: 600;
+  color: var(--color-err);
+}
+
+.palindromeResult.oprResult {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+/* spinner animation */
+@keyframes spinner {
+  100% {
+    rotate: 360deg;
+  }
+}
+
+/* responsivenes css */
+@media (min-width: 1304px) {
+  .appBody {
+    position: relative;
+  }
+
+  .wordCounter {
+    position: sticky;
+    top: 1rem;
+  }
+
+  .instructions {
+    flex-direction: row;
+  }
+}

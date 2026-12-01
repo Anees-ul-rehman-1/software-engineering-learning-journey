@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uber Eats Pakistan - Order Food Online</title>
+    <!-- css files  -->
+    <link rel="stylesheet" href="CSS/navbar.css">
+    <link rel="stylesheet" href="CSS/footer.css">
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- font family  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+    <!-- icon library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <header>
+        <p class="short-spons"> <span class="short-spons01"> &bull; Limited founders' spots open</span>—50% off first 5
+            orders for early sign-ups. Pre-register →</p>
+        <nav>
+            <div class="left-navbar">
+                <a href="#" class="logo">
+                    <span class="logo-design">UE</span>
+                    <span class="logo-first-name">Uber</span>
+                    <span class="logo-second-name">Eats</span>
+                    <span class="logo-third-name">Pakistan</span>
+                </a>
+            </div>
+            <ul class="center-navbar">
+                <li><a href="#">Home</a></li>
+                <li><a href="Pages/restaurant-listing.html">Restaurant Listing</a></li>
+                <li><a href="Pages/restaurant-details.html">Restaurant Details</a></li>
+                <li><a href="Pages/checkout.html">Checkout</a></li>
+                <li><a href="Pages/order-success.html">Order Success</a></li>
+            </ul>
+            <div class="right-navbar">
+                <a class="login" href="../Pages/login.html">Login</a>
+                <a class="signin" href="../Pages/signup.html">Sign Up </a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="home-layout">
+
+            <!-- content sections  -->
+            <div class="sections">
+                <section class="hero-section">
+                    <span class="announcement"><span class="pk">&bull; Pk</span>Launching 2026. Pre-registration
+                        open</span>
+                    <p class="hero-heading">Pakistan's food,</p>
+                    <span class="italic-in-h1">finally</span>
+                    <span class="hero-heading-part">delivered right.</span>
+                    <p class="hero-section-bio">
+                        From Karachi biryani to Lahori chai - order from thousands of restaurants, home chefs and tiffin
+                        services. Pre-register now and lock in founder perks before launch.
+                    </p>
+                </section>
+                <div class="offers-for-customers-restaurant">
+                    <section class="customer-offer">
+                        <p class="offer-heading">
+                            50% off x 5 orders
+                        </p>
+                        <p class="offer-bio">
+                            For pre-registered customers
+                        </p>
+                    </section>
+                    <section class="restaurant-offer">
+                        <p class="offer-heading">
+                            0% commsission, 90 days
+                        </p>
+                        <p class="offer-bio">
+                            For restaurant partners
+                        </p>
+                    </section>
+                </div>
+
+                <div class="our-ratting">
+                    <section class="profile-image-section">
+                        <img class="profile-image" src="assets/images/aliza.jpg">
+                        <img class="profile-image" src="assets/images/Anees Ul Rehman.jpg">
+                        <img class="profile-image" src="assets/images/aliza.jpg">
+                        <img class="profile-image" src="assets/images/Anees Ul Rehman.jpg">
+                        <img class="profile-image" src="assets/images/aliza.jpg">
+                    </section>
+
+                    <section>
+                        <div class="rating-star">
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                        </div>
+                        <div class="total-number-people">
+                            <p><b>13,534 people</b> from 18 cities pre-registered this month</p>
+                        </div>
+
+                    </section>
+                </div>
+                <div class="top-cities">
+                    <section class="live-city-header">
+                        <p class="header-first-p"><span class="bull">&bull;</span> Cities going live first</p>
+                        <p class="header-small-line">Top cities by pre-registered -updated live</p>
+                    </section>
+                    <section class="cities-percentage">
+                        <div class="city">
+                            <p>01 Karachi</p>
+                            <div class="progress-container">
+                                <div class="inner-container" style="width: 87%;"></div>
+                            </div>
+                            <p class="percentage-text">87%</p>
+                        </div>
+                        <div class="city">
+                            <p>02 Lahore</p>
+                            <div class="progress-container">
+                                <div class="inner-container" style="width: 72%;"></div>
+                            </div>
+                            <p class="percentage-text">72%</p>
+                        </div>
+                        <div class="city">
+                            <p>03 Islamabad</p>
+                            <div class="progress-container">
+                                <div class="inner-container" style="width: 61%;"></div>
+                            </div>
+                            <p class="percentage-text">61%</p>
+                        </div>
+                        <div class="city">
+                            <p>04 Rawalpindi</p>
+                            <div class="progress-container">
+                                <div class="inner-container" style="width: 48%;"></div>
+                            </div>
+                            <p class="percentage-text">48%</p>
+                        </div>
+                    </section>
+                    <section class="pre-register-button">
+                        <a href="#form">Your city not listed?  <span class="pre-green">Pre-register</span> to bring us
+                            there sooner  &rarr;</a>
+                    </section>
+                </div>
+
+            </div>
+
+            <!-- offer for lunch perk forms  -->
+            <div id="form" class="lunch-perk-form">
+                <section class="form-top-section">
+                    <p class="offer-close-time">
+                        <span class="bullet"> &bull; </span> founders'offer-closes at launch
+                    </p>
+                    <p class="form-heading">
+                        Claim your lunch perks
+                    </p>
+                    <p class="offer-time">free-60 seconds. No card needed</p>
+                </section>
+                <form>
+                    <!-- buttons for change forms type  -->
+                    <div class="form-type">
+                        <button class="form-type-button">I want to order</button>
+                        <button class="form-type-button">I own a restaurant</button>
+                    </div>
+
+                    <div class="form-data">
+                        <label for="name">Name*</label>
+                        <input class="collect-data" type="text" id="name" placeholder="e.g. Ahmed Khan">
+                    </div>
+
+                    <div class="form-data">
+                        <label for="phone-number">Phone*</label>
+                        <input class="collect-data" type="tel" id="phone-number" placeholder="+923XXXXXXXXX">
+                    </div>
+
+                    <div class="form-data">
+                        <label for="email">Email*</label>
+                        <input class="collect-data" type="text" id="email" placeholder="you@example.com">
+                    </div>
+
+                    <div class="form-data">
+                        <label for="gender">Gender</label>
+                        <select name="gender" id="gender">
+                            <option value="gender" selected disabled>Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                            <option value="prefer not">Prefer not</option>
+                        </select>
+                    </div>
+
+                    <div class="form-data">
+                        <label for="city">City*</label>
+                        <select name="city" id="city">
+                            <option value="city" selected disabled>Select your city</option>
+                            <option value="karachi">Karachi</option>
+                            <option value="lahore">Lahore</option>
+                            <option value="multan">Multan</option>
+                            <option value="umerkot">Umerkot</option>
+                            <option value="hyderabad">Hyderabad</option>
+                        </select>
+                    </div>
+
+                    <div class="form-data">
+                        <label for="area">Area*</label>
+                        <select name="area" id="area">
+                            <option value="are" selected disabled>Select your area</option>
+                            <option value="dha">DHA (defence)</option>
+                            <option value="clifton">Clifton</option>
+                            <option value="nazimabad">Nazimabad</option>
+                        </select>
+                    </div>
+
+                    <div class="form-data">
+                        <p>How often do you order food?</p>
+                        <select>
+                            <option value="daily" selected disabled>Daily</option>
+                            <option value="2-4/wk">2-4x/wk</option>
+                            <option value="2-4/month">2-4x/mo</option>
+                            <option value="rarely">Rarely</option>
+                        </select>
+                    </div>
+
+                    <p class="food-you-love">What food do you love?</p>
+                    <div class="your-fav-food">
+                        <div class="fav-food">
+                            <label>
+                                <input type="checkbox" name="food" value="desi">
+                                Desi
+                            </label>
+                        </div>
+
+                        <div class="fav-food">
+                            <label>
+                                <input type="checkbox" name="food" value="BBQ & Karachi">
+                                BBQ & Karahi
+                            </label>
+                        </div>
+
+                        <div class="fav-food">
+                            <label>
+                                <input type="checkbox" name="food" value="biryani">
+                                Biryani
+                            </label>
+                        </div>
+
+                        <div class="fav-food">
+                            <label class="fav-food">
+                                <input type="checkbox" name="food" value="Burger & Pizza">
+                                Burger & Pizza
+                            </label>
+                        </div>
+
+                        <div class="fav-food">
+                            <label class="fav-food">
+                                <input type="checkbox" name="food" value="chinese">
+                                Chinese
+                            </label>
+                        </div>
+
+                        <div class="fav-food">
+                            <label class="fav-food">
+                                <input type="checkbox" name="food" value="continental">
+                                Continental
+                            </label>
+                        </div>
+
+                        <div class="fav-food">
+                            <label class="fav-food">
+                                <input type="checkbox" name="food" value="cafe & bakery">
+                                Cafe & Bakery
+                            </label>
+                        </div>
+
+                        <div class="fav-food">
+                            <label class="fav-food">
+                                <input type="checkbox" name="food" value="healthy">
+                                Healthy
+                            </label>
+                        </div>
+
+                        <div class="fav-food">
+                            <label class="fav-food">
+                                <input type="checkbox" name="food" value="homemade">
+                                Homemade/Tiffen
+                            </label>
+                        </div>
+
+                        <div class="fav-food">
+                            <label class="fav-food">
+                                <input type="checkbox" name="food" value="desserts">
+                                desserts
+                            </label>
+                        </div>
+                    </div>
+
+                    <p class="food-you-love">How do you like to eat?</p>
+                    <div class="place-eating">
+
+                        <label class="fav-food">
+                            <input type="radio" name="eat" id="delivery">
+                            Delivery
+                        </label>
+
+                        <label class="fav-food">
+                            <input type="radio" name="eat" id="takeway">
+                            Takeway
+                        </label>
+
+                        <label class="fav-food">
+                            <input type="radio" name="eat" id="dine-in">
+                            Dine-in
+                        </label>
+                    </div>
+
+                    <div class="claim-perk">
+                        <button class="submit-button">Claim lunch perks &rarr;</button>
+                    </div>
+
+                    <div class="trust">
+                        <p> <span class="tick-mark">&#10004;</span> No spam</p>
+                        <p><span class="tick-mark">&#10004;</span> Privacy</p>
+                        <p><span class="tick-mark">&#10004;</span> Unsubscribe anytime</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div id="press" class="press-section">
+            <p class="featured-in-press">
+                As featured in pakistan's leading food & tech press
+            </p>
+            <div class="press">
+                <p class="channel">Dawn</p>
+                <p class="channel">The News</p>
+                <p class="channel"> Tribune</p>
+                <p class="channel">Geo</p>
+                <p class="channel">Profit</p>
+                <p class="channel">Duniya</p>
+                <p class="channel">ARY News</p>
+            </div>
+        </div>
+        <div id="how-it-works" class="how-works-section">
+            <div class="how-works-section-heading">
+                <p class="how-it-works">&mdash; How it works</p>
+                <div class="how-works-heading">
+                    <p class="how-works-first-heading">Three steps. <span class="how-works-second-heading">Zero
+                            hassle.</span></p>
+                    <a class="start-now" href="#form">Start now &rarr;</a>
+                </div>
+            </div>
+            <div class="how-works-cards">
+                <div class="how-it-works-card">
+                    <p class="card-number">01</p>
+                    <p class="card-title">Pre-register today</p>
+                    <p class="card-bio">Tell us where you are and what you love. Takes under a minute &mdash; no card,
+                        no commitment.</p>
+                </div>
+                <div class="how-it-works-card">
+                    <p class="card-number">02</p>
+                    <p class="card-title">We launch in your city</p>
+                    <p class="card-bio">You'll be the first to know &mdash; by email and SMS &mdash; when we go live in
+                        Karachi, Lahore, Islamabad and beyond.</p>
+                </div>
+                <div class="how-it-works-card">
+                    <p class="card-number">03</p>
+                    <p class="card-title">Enjoy founder perks</p>
+                    <p class="card-bio">50% off your first 5 orders, free delivery for 30 days, priority restaurant
+                        onboarding &mdash; locked in for life.</p>
+                </div>
+            </div>
+        </div>
+        <div id="compare commission" class="uber-vs-other-section">
+            <div class="uber-vs-other">
+                <p class="side-by-side">Side by side</p>
+                <p class="uber-vs-other-title">Uber Eats vs Foodpands vs Cheetey</p>
+                <p class="uber-vs-other-bio">A real Foodpanda alternative &mdash; built for restaurants that want to
+                    keep more of every order, and for customers who want more cuisine choice.</p>
+            </div>
+            <div class="table">
+                <table>
+                    <thead>
+                        <tr class="tr-head">
+                            <th>Feature</th>
+                            <th>Uber Eats PK</th>
+                            <th>Foodpanda</th>
+                            <th>Cheetay</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Restaurant commsission</td>
+                            <td><span class="tick-mark">&#10004;</span> 0% for 90 days, then below market</td>
+                            <td>~15~25%</td>
+                            <td>~12~20%</td>
+                        </tr>
+                        <tr>
+                            <td>Customer launch offer</td>
+                            <td><span class="tick-mark">&#10004;</span> 50% offx5 + free delivery 30 days</td>
+                            <td>Occasional vouchers</td>
+                            <td>Occasional discounts</td>
+                        </tr>
+                        <tr>
+                            <td>Home chef / tiffen support</td>
+                            <td><span class="tick-mark">&#10004;</span> Dedicated category</td>
+                            <td>Limited</td>
+                            <td>Limited</td>
+                        </tr>
+                        <tr>
+                            <td>SMS confirmation (for outages)</td>
+                            <td><span class="tick-mark">&#10004;</span> Yes</td>
+                            <td>App only</td>
+                            <td>App only</td>
+                        </tr>
+                        <tr>
+                            <td>Cities at launch</td>
+                            <td><span class="tick-mark">&#10004;</span> 19 cities rolling out</td>
+                            <td>Most major cities</td>
+                            <td>Lahore focused</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="table-last-line">
+                Comparison based on publicly available rates as of 2026. Actual restaurant commssions vary by category
+                and contract.
+            </p>
+        </div>
+        <div id="cities-causine" class="future-of-uber-eats">
+            <div class="built-for-2026">
+                <P class="why-uber-eats">
+                    why uber eats pakistan
+                </P>
+                <p class="pakistan-next-delivery">
+                    Pakistan's next food dleivery app &mdash; <span class="built-for-future">built for 2026.</span>
+                </p>
+                <p class="future-of-uber-eats-bio">
+                    Pakistan's food delivery market is worth over <b>&#36;1.7 billion in 2026</b> and growing at 11.5% a
+                    year, yet most restaurants and customers are stuck with high commissions, narrow cuisine choices and
+                    shaky serevice during internet shutdowns. Uber Eats Pakistan is launching to fix all three &mdash;
+                    starting in Karachi, Lahore, Isalamabad and Rawalpindi, then expanding across the country.
+                </p>
+            </div>
+            <div class="cities-and-food-type">
+                <div class="order-food-city">
+                    <p class="cities-and-food-type-heading">
+                        Order food online in your city
+                    </p>
+                    <p class="cities-and-food-type-bio">
+                        Delivery launching in 19+ cities &mdash; every major hub and a long tail of mid-tier cities:
+                    </p>
+                    <div class="major-cities">
+                        <span class="cities-and-foods">Food delivery Karachi</span>
+                        <span class="cities-and-foods">Order food Lahore</span>
+                        <span class="cities-and-foods">Food dlivery Islamabad</span>
+                        <span class="cities-and-foods">Rawalpindi delivery</span>
+                        <span class="cities-and-foods">Faisalabad food</span>
+                        <span class="cities-and-foods">Multan delivery</span>
+                        <span class="cities-and-foods">Peshawar food online</span>
+                        <span class="cities-and-foods">Quetta delivery</span>
+                        <span class="cities-and-foods">Gujranwala</span>
+                        <span class="cities-and-foods">Sialkot</span>
+                        <span class="cities-and-foods">Bahawalpur</span>
+                        <span class="cities-and-foods">Sahiwal</span>
+                        <span class="cities-and-foods">Hyderabad</span>
+                    </div>
+                    <p class="cities-and-food-type-bio">Neighborhood coverage includes DHA, Gulberg, Clifton, Bahria
+                        Towm, F-7, F-8, Johr Town, Model Town, Gulshan-e-iqbal, Hayatabad, Latifabad and more.</p>
+                </div>
+                <div class="food-types">
+                    <p class="cities-and-food-type-heading">Every cuisine you crave</p>
+                    <p class="cities-and-food-type-bio">From street favourites to fine dining &mdash; and home chefs no
+                        one else carries:</p>
+                    <div class="major-cities">
+                        <span class="cities-and-foods">Desi food delivery</span>
+                        <span class="cities-and-foods">Biryani delivery</span>
+                        <span class="cities-and-foods">BBQ & Karahi</span>
+                        <span class="cities-and-foods">Burgers & fast food</span>
+                        <span class="cities-and-foods">Pizza delivery</span>
+                        <span class="cities-and-foods">Chinese food online</span>
+                        <span class="cities-and-foods">Continental</span>
+                        <span class="cities-and-foods">Cafe & bakery</span>
+                        <span class="cities-and-foods">Healthy & diet</span>
+                        <span class="cities-and-foods">Homemade tiffen</span>
+                        <span class="cities-and-foods">Desserts & sweets</span>
+                        <span class="cities-and-foods">Iftari & sahri (Ramadan)</span>
+                    </div>
+                    <p class="cities-and-food-type-bio">All restaurants and home chefs are verified for hygiene and
+                        halal certification before going live.</p>
+                </div>
+            </div>
+        </div>
+        <div class="tired-of-paying-high-commission">
+            <div class="tired-of-paying-25">
+                <p class="for-restaurant-owners">&mdash; For Restaurant Owners</p>
+                <P class="tired-of-paying">Tired of paying <span class="25"> 25% </span>commission to Foodpanda?</P>
+                <p class="tired-of-paying-bio">Uber Eats Pakistan is being built around restaurant econmics &mdash;
+                    because when restaurans make more money, food gets better and prices stay fair. Wheathter you run a
+                    single dhaba, a chain of cafes, a cloud kitchen, or you're a home chef selling biryani out of
+                    kitchen &mdash; list with us.</p>
+                <div class="buttons">
+                    <a href="Pages/restaurant-listing.html" class="list-your-restaurant">List your restaurant &rarr;</a>
+                    <a href="#faq" class="read-faq">Read FAQ</a>
+                </div>
+            </div>
+            <div class="facilities-for-restaurant-owners">
+                <P class="facility"><span class="correct-mark">&#10004;</span> 0% commission for 90 days when you
+                    pre-register before launch.</P>
+                <p class="facility"><span class="correct-mark">&#10004;</span> Free menu setup & food photography
+                    handled by our onboarding team.</p>
+                <p class="facility"><span class="correct-mark">&#10004;</span> Lower long-term commission &mdash; Keep
+                    more of every order.</p>
+                <p class="facility"><span class="correct-mark">&#10004;</span> Dedicated account manager for your first
+                    6 months.</p>
+                <p class="facility"><span class="correct-mark">&#10004;</span> Cloud kitchens, dhabas, home chefs welcome
+                    &mdash; not just big chains.</p>
+                <p class="facility"><span class="correct-mark">&#10004;</span> SMS-based order routing for areas with
+                    unrelaible internet.</p>
+            </div>
+        </div>
+        <div id="faq" class="faq-you-want">
+            <div class="faq-you-want-intro">
+                <p class="faq">&mdash; FAQ</p>
+                <p class="faq-heading">Eveerything you'd want to know.</p>
+                <p class="faq-bio">Still got questions about commissions, launch dates, or how to list your restaurant?
+                    We've answered the big ones &mdash; and our team is happy to help with the rest.</p>
+                <div class="talk-to-our-call-center">
+                    <p class="call-center-heading">Need to talk to a human?</p>
+                    <p class="call-center-bio">For restaurant onboarding, partnership and press queries.</p>
+                    <a href="#" class="email">[Email protected]</a>
+                </div>
+            </div>
+            <div class="faq-q-and-answers">
+                <div class="question-and-answer">
+                    <p class="question">Q 01: When is Uber Eats Pakistan launching in Pakistan?</p>
+                    <p class="answer">Uber Eats Pakistan is launching in 2026. Initial cities are Karachi, Lahore,
+                        Islamabad and Rawalpindi, followed by Faisalabad, Multan, Peshawar, Quetta and other major
+                        cities. Pre-registered users get early access and exclusive founder discounts.</p>
+                </div>
+                <div class="question-and-answer">
+                    <p class="question">Q 02: What's the commission rate for restaurants?</p>
+                    <p class="answer">Restaurants who pre-registered lock in 0% commission for the first 90 days. After
+                        that our rates are meaningfully lower than Foodpanda's typical 15&mdash;25%. There are no signup
+                        fees and no monthly subscription &mdash; you only pay when orders come in.</p>
+                </div>
+                <div class="question-and-answer">
+                    <p class="question">Q 03: Can home chefs and tiffen services list on Uber Eats Pakistan?</p>
+                    <p class="answer">Yes. We have a dedicated <b>Homemade & Tiffin</b> category specifically for
+                        home-based cooks, ghar ka khana sellers and small tiffin services. Many cities already have
+                        established home chef communities &mdash; Karachi's DHA and Clifton, Lahore's Gulberg and DHA,
+                        Islamabad's F-sectors &mdash; and we want to help grow.</p>
+                </div>
+                <div class="question-and-answer">
+                    <p class="question">Q 04: How is the customer launch offer different from Foodpanda's vouchers?</p>
+                    <p class="answer">Pre-registered customers get <b>50% off their first 5 order</b> plus <b>free
+                            delivery for 30 days</b> &mdash; locked in the moment we launch. This is not a one-time
+                        voucher; it's a founder benefit that stacks across multiple orders.</p>
+                </div>
+                <div class="question-and-answer">
+                    <p class="question">Q 05: Will Uber Eats work during internet shutdowns?</p>
+                    <p class="answer">Pakistan has experienced multiple internet shutdowns that have cut food delivery
+                        orders by 30 &mdash; 50% on affected days. We're building <b>SMS-based order confirmation and
+                            tracking so restaurants don't lose revenue and customers can still get fed when the internet
+                            is patchy.</b></p>
+                </div>
+                <div class="question-and-answer">
+                    <p class="question">Q 06: Which neighbourhood will be covered first?</p>
+                    <p class="answer">At launch, we'll cover the highest-density areas in each city. In Karachi: DHA,
+                        Clifton, PECHS, Gulshan-e-Iqbal, Bahadurabad, Bahria Town. In lahore: DHA, Gulberg, Model Town,
+                        Johar Town, Satellite Town. Coverage expands quickly based on pre-registration densiy &mdash; so
+                        the more people sign up in you area, the sooner we arrrive.</p>
+                </div>
+                <div class="question-and-answer">
+                    <p class="question">Q 07: Is Uber Eats Pakistan halal certified?</p>
+                    <p class="answer">Every listed restaurant must confirm halal compilance during onboarding. We work
+                        only with restaurants serving halal food unless the listing is explicitly marked otherwise (rare
+                        cases like specific seafood-only spots).</p>
+                </div>
+            </div>
+        </div>
+        <div class="founder-window">
+            <p class="founder-window-heading">Don't miss the <span class="italic-green">founder's window.</span></p>
+            <p class="founder-window-bio">50% off x 5 orders for customers. 0% commission for 90 days for restaurants.
+                Locked in when you sign up today.</p>
+            <a href="#form" class="founder-window-button">Pre-register now &rarr;</a>
+            <div class="trust">
+                <p><span class="tick-mark">&#10004;</span> 60-second signup</p>
+                <p><span class="tick-mark">&#10004;</span> NO credit card</p>
+                <p><span class="tick-mark">&#10004;</span> Cancel anytime</p>
+            </div>
+        </div>
+    </main>
+    <footer> 
+        <div class="footer-container">
+            <div class="footer-logo-desc">
+                <a href="#" class="footer-logo">
+                    <span class="footer-logo-design">UE</span>
+                    <span class="footer-logo-first-name">Uber</span>
+                    <span class="footer-logo-second-name">Eats</span>
+                    <span class="footer-logo-third-name">Pakistan</span>
+                </a>
+                <p class="footer-container-bio">Pakistan's next food delivery app &mdash; launching 2026 in Karachi, Lahore, Islamabad, Rawalpindia and beyind. Better economics for restaurants. Better choice for customers.</p>
+            </div>
+            <div class="footer-anchor-link">
+                <P class="footer-links-title">Customers</P>
+                <a href="#form" class="footer-link">Pre-register</a>
+                <a href="#how-it-works" class="footer-link">How it works</a>
+                <a href="#cities-causine" class="footer-link">Cities & cuisines</a>
+                <a href="#faq" class="footer-link">FAQ</a>
+            </div>
+            <div class="footer-anchor-link">
+                <p class="footer-links-title">Restaurants</p>
+                <a href="Pages/restaurant-listing.html" class="footer-link">List your restaurant</a>
+                <a href="#compare commission" class="footer-link">Compare commissions</a>
+                <a href="#faq" class="footer-link">Partner FAQ</a>
+                <a href="#" class="footer-link">Partner support</a>
+            </div>
+            <div class="footer-anchor-link">
+                <p class="footer-links-title">Company</p>
+                <a href="#" class="footer-link">Contact</a>
+                <a href="#" class="footer-link">Privacy policy</a>
+                <a href="#" class="footer-link">Terms of service</a>
+                <a href="#press" class="footer-link">Press</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p class="copyright-uber-eats">&#64; Uber Eats Pakistan &mdash; ubereats.com.pk</p>
+            <p class="launching-across-pk">Launching in 19 cities across Pakistan, including AJK.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

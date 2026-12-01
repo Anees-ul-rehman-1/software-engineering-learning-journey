@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.stack{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    min-height: 100vh;
+    background-image: url(asssets/images/pattern-background-mobile.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: #E1E9FF;
+}
+
+section {
+    width: min(100% - 2rem, 22rem);
+    flex-direction: column;
+    background-color: white;
+    box-shadow: 0px 0px 100px 0px grey;
+    border-radius: 10px;
+    gap: clamp(.5rem, 5vw, 1rem);
+}
+
+.card-hero-image img {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+.card-details {
+    flex-direction: column;
+    gap: clamp(.3rem, 5vw, .8rem);
+    padding: clamp(.5rem, 5vw, 1rem);
+}
+
+h1 {
+    text-align: center;
+    font-size: clamp(1.5rem, 5vw, 2rem);
+}
+
+p {
+    text-align: center;
+    color: grey;
+    line-height: 1.5;
+}
+
+.card-plan {
+    width: 85%;
+    justify-content: space-between;
+    background-color: #E1E9FF;
+    padding-block: .5rem;
+    padding-inline: clamp(1rem, 5vw, 1.5rem);
+    border-radius: 10px;
+}
+
+.card-btns {
+    width: 100%;
+    flex-direction: column;
+    margin-bottom: clamp(1rem, 5vw, 1.5rem);
+
+}
+
+.card-btns button {
+    width: 85%;
+    border: none;
+    padding: clamp(.5rem, 5vw, 1rem);
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.proceed-btn {
+    background-color: blue;
+    color: white;
+    box-shadow: 0 1px 30px 0 grey;
+}
+
+ .cancel-btn {
+   background-color: transparent;
+} 
+
+@media (max-width: 768px) {
+    main {
+        background-image: url(asssets/images/pattern-background-desktop.svg);
+        background-size: contain;
+        background-position: top;
+    }
+}

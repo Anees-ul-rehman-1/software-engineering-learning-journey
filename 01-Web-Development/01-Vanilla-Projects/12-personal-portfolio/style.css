@@ -1,0 +1,180 @@
+@font-face {
+    font-family: "logo font";
+    src: url(assets/rockybilly/Rockybilly.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+
+body{
+    background-color: #F7F7F7;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    /* overflow: hidden; */
+}
+
+
+/* hero section styling  */
+
+/* hero section left side content styling */
+.hero{
+    display: flex;
+}
+
+.hero-left-content{
+    padding: 5pc 10pc;
+    margin-top: 5pc;
+}
+
+.profession{
+    color: #FCBB2E;
+    font-size: large;
+    font-weight: 500;
+    margin-bottom: 1pc;
+}
+
+h1{
+    /* font-family: "logo font"; */
+    font-size: 60px;
+    margin-bottom: 2pc;
+}
+
+.bio{
+    letter-spacing: .5px;
+    line-height: 1.5;
+    font-size: large;
+    color: grey;
+    width: 27pc;
+    margin-bottom: 2pc;
+}
+
+.hero-left-content-buttons{
+    display: flex;
+    gap: 2pc;
+    align-items: center;
+}
+
+.hero-left-content-buttons a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    padding: 1pc;
+    border-radius: 10px;
+    width: 9pc;
+    box-shadow: 0 0 5px #FCBB2E;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.hero-left-content-buttons a:hover{
+    transform: translateY(-3px) scale(1.03);
+    box-shadow:  0 0 5pc 0 #FCBB2E;
+}
+
+.view-projects{
+    background: #FCBB2E;
+}
+
+/*hero section right side content styling */
+
+.hero-right-content{
+    position: absolute;
+    top: 5.3pc;
+    right: 0;
+}
+
+.hero-right-content img{
+    width: 50pc;
+    display: block;
+    overflow: hidden;
+    /* height: 50pc; */
+}
+
+
+/* projects section  */
+
+#projects{
+    margin-top: 10pc;
+}
+
+h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2.4pc;
+    justify-self: center;
+    margin-bottom: 5pc;
+    box-shadow: 0px 5px 0px 0 #FCBB2E;
+}
+
+.project-card{
+    display: flex;
+    width: 60pc;
+    justify-self: center;
+    
+    box-shadow: 0 0 10pc 0 lightgray;
+    background-color: white;
+    border-radius: 1pc;
+    margin-bottom: 5pc;
+}
+
+.card-left-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3pc;
+    /* align-items: center; */
+}
+
+h3{
+    font-size: 25px;
+    margin-bottom: 1pc;
+}
+
+.project-bio{
+    color: grey;
+    letter-spacing: .5px;
+    margin-bottom: 3pc;
+}
+
+.view-project{
+    font-weight: 600;
+    color: black;
+    background-color: #FCBB2E;
+    box-shadow: 0 0 5px #FCBB2E;
+    border-radius: 2pc;
+    width: fit-content;
+    text-decoration: none;
+    padding: 15px 25px;
+    transition: 0.3s ease-in; 
+}
+
+.view-project:hover{
+    transform: translateY(-3px) scale(1.03);
+    box-shadow:  0 0 2pc 0 #FCBB2E;
+}
+
+.project-image{
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: 0.3s ease;
+}
+
+.project-image:hover{
+    transform: translateY(-1px) scale(1.01);
+}
+
+.right-side-image{
+    border-radius: 0 1pc 1pc 0;
+}
+
+.left-side-image{
+    border-radius: 1pc 0 0 1pc;
+}
+
+
+
+

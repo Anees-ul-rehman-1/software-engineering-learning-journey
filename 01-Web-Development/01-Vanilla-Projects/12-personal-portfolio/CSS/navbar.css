@@ -1,0 +1,36 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo{
+    font-family: "logo font";
+}
+
+.logo a{
+    color: #FCBB2E;
+    padding-top: 1pc;
+    margin-left: 8pc;
+    
+}
+
+.navigation-link{
+    display: flex;
+    padding-right: 8pc;
+    border-radius: 0px 0 0 4pc;
+    background-color: #FCBB2E;
+    gap: 2.5pc;  
+}
+
+.navigation-link a:hover{
+    transform: translateY(4px) scale(1.09);
+}
+
+nav a{
+    padding: 2.04pc;
+    text-decoration: none;
+    color: black;
+    font-size: large;
+    font-weight: 500;
+    transition: 0.3s ease;
+}

@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    color: rgb(64, 62, 62);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    gap: 5rem;
+}
+
+/* her container styling  */
+.hero-bg {
+    background-image: url(assets/images/bg-header-mobile.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    z-index: -1;
+
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: calc(100% - 4rem);
+    gap: clamp(2rem, 5vw, 3rem);
+}
+
+.hero-container {
+    padding-top: clamp(7rem, 15vw, 10rem);
+}
+
+div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(.5rem, 5vw, 1rem)
+}
+
+.logo {
+    width: 5rem;
+}
+
+h1 {
+    text-align: center;
+    width: 90%;
+}
+
+.short-bio {
+    font-weight: 500;
+    color: #a8a8a8;
+    text-align: center;
+    letter-spacing: .2px;
+    line-height: 1.5;
+    width: min(100% - 2.6rem, 32rem);
+}
+
+.download-links {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 5rem;
+}
+
+.download-links a {
+    text-decoration: none;
+    padding-block: 1rem;
+    padding-inline: 3rem;
+    border-radius: 2rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.download-links a:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+
+.ios-download-btn {
+    background-color: #26BBA4;
+    box-shadow: 0 5px 2px #1ba388;
+}
+
+.mac-download-btn {
+    background-color: #5F71FE;
+    box-shadow: 0 5px 2px #4455d4;
+}
+
+h2 {
+    width: 90%;
+    text-align: center;
+}
+
+/* features section styling  */
+.software-features {
+    gap: 4rem;
+}
+
+.software-features img {
+    width: 100%
+}
+
+.features {
+    gap: 0;
+}
+
+.features div {
+    gap: .5rem;
+    padding: .8rem 1.5rem;
+}
+
+/* software responsivness on different device section styling */
+.software-resopnsivness img {
+    width: 100%;
+}
+
+/* tools section styling  */
+.tools-section {
+    gap: 2rem;
+}
+
+.tools {
+    gap: 3rem;
+}
+
+.social-companies {
+    gap: 3rem;
+}
+
+footer {
+    display: grid;
+    gap: 3rem;
+    place-items: center;
+    background-color: #F3F6F8;
+    padding: clamp(.5rem, 5vw, 1.5rem);
+}
+
+.footer-logo {
+    width: 50px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: grey;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+.social-media-links {
+    flex-direction: row;
+    gap: 3rem;
+}
+
+.social-media-links a:hover {
+    transform: translateY(-2px) scale(1.01);
+}
+
+@media (min-width: 700px) {
+    .hero-bg {
+        background-image: url(assets/images/bg-header-desktop.png);
+    }
+
+    .download-links {
+        flex-direction: row;
+    }
+
+    footer {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .footer-links {
+        flex-direction: row;
+    }
+}
+
+@media (min-width: 900px) {
+    .software-features {
+        flex-direction: row;
+        width: 100%;
+        gap: 0;
+        justify-content: space-evenly;
+
+    }
+
+    .software-features .short-bio {
+        width: 20rem;
+    }
+
+    .software-features img {
+        width: 50%;
+        display: block;
+    }
+
+    .features {
+        gap: 2rem;
+    }
+
+    .software-resopnsivness img {
+        width: 50%;
+    }
+
+    .tools {
+        flex-direction: row;
+    }
+
+    .tools .short-bio {
+        width: 20rem;
+    }
+
+    .social-companies {
+        flex-direction: row;
+    }
+}

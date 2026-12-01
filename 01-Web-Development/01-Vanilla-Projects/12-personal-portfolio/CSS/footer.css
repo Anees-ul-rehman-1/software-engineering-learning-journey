@@ -1,0 +1,64 @@
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer div {
+    font-weight: 600;
+}
+
+.social-container{
+    /* position: fixed; */
+    bottom: 0;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.social-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    color: #F7F7F7;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.facebook{ background-color: black; }
+.facebook:hover{
+    transform: translateY(-5px);
+}
+
+.instagram{ background-color: black; }
+.instagram:hover{
+    transform: translateY(-5px);
+}
+
+.x-twitter{ background-color: black; }
+.x-twitter:hover{
+    transform: translateY(-5px);
+}
+
+.linkedin{
+    background-color: black;
+}
+.linkedin:hover{
+    transform: translateY(-5px);
+}
+
+.footer-png{
+    height: 15pc;
+    display: block;
+    position: absolute;
+    left: 0;
+    width: 95pc;
+}
+

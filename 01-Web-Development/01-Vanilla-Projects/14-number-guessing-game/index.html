@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Play Guess My Number - a fun and interactive browser-based number guessing game built with vanilla JavaScript. Test your luck and logic!">
+    <meta name="author" content="Anees Ul Rehman">
+    <meta property="og:title" content="Guess My Number - JS Game">
+    <meta property="og:description" content="A fun browser-based number guessing game built with Vanilla JavaScript.">
+    <meta property="og:type" content="website">
+
+    <!-----   CSS stylesheet  ----->
+    <link rel="stylesheet" href="style.css">
+
+    <!-----  favicon  ----->
+    <link rel="shortcut icon" href="images/logo.webp" type="image/webp">
+
+    <!-----  Google Fonts  ----->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <title>Guess My Number | Number Guessing Game</title>
+</head>
+
+<body>
+    <!-----  spinner  ----->
+    <div class="pageLoader" aria-label="Loading">
+        <div class="spinner"></div>
+    </div>
+    <!-----  navbar  ----->
+    <header>
+        <nav class="stack">
+            <a href="#"><img class="logo" src="images/logo.webp" alt="Guess My Number Logo" width="64px"
+                    height="64px"></a>
+            <button class="resetBtn">Reset</button>
+        </nav>
+    </header>
+    <!-----  main content  --->
+    <main class="stack">
+        <section class="heroSection stack">
+            <div class="playground stack">
+                <div class="stack">
+                    <h1>Guess My Number</h1>
+                    <p class="shortBio">"Pick a range, I'll pick a number — can you guess it?"</p>
+                </div>
+                <div class="rangeGroup stack">
+                    <p class="hint">Set your range
+                    <p>
+                    <div class="rangeSet stack">
+                        <label for="minRange" class="visually-hidden">Minimum range</label>
+                        <input type="number" id="minRange" class="rangeInput" placeholder="0">
+
+                        <label for="maxRange" class="visually-hidden">Maximum range</label>
+                        <input type="number" id="maxRange" class="rangeInput" placeholder="99999+">
+                    </div>
+                </div>
+                <div class="stack guessGroup">
+                    <input class="guessInput" id="input" type="number" placeholder="Enter Your Guess Number">
+                    <button class="guessBtn">Guess</button>
+                </div>
+            </div>
+            <div class="resultBox stack">
+                <div>
+                    <h2>Your Attempts</h2>
+                    <span>Your attempts result will show up here</span>
+                </div>
+                <div class="gameAttempt stack">
+
+                </div>
+            </div>
+        </section>
+        <section class="stack">
+            <h2>How to Play</h2>
+            <ol>
+                <li>Set your range by entering a minimum and maximum number.</li>
+                <li>Type your guess and press <strong>Enter</strong> or click <strong>Guess</strong>.</li>
+                <li>Only numbers are allowed — letters will trigger a warning.</li>
+                <li>Wrong guesses shake, buzz, and get logged in your attempt history.</li>
+                <li>Changing the range starts a fresh round with a new number and clears history.</li>
+                <li>Click <strong>Reset</strong> anytime to clear everything and start over.</li>
+            </ol>
+        </section>
+    </main>
+    <!-----  footer  ----->
+    <footer>
+        <p>Built with 💙 using HTML, CSS &amp; Vanilla JavaScript</p>
+        <p>
+            <a href="https://github.com/Anees-ul-rehman-1" target="_blank" rel="noopener noreferrer">GitHub</a>
+            &middot;
+            <a href="https://github.com/Anees-ul-rehman-1/guess-my-number-game" target="_blank">View Source</a>
+        </p>
+        <p>&copy; 2026 Anees Ul Rehman</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

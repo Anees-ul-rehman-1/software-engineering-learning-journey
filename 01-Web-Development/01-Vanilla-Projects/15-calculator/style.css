@@ -1,0 +1,122 @@
+/* ... Universal Styling ... */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --backgroundPrimary: #ffffff;
+    --backgroundSecondry: #F5F5F7;
+    --mainButton: #E0E0E0;
+    --text: #1A1A1A;
+    --operators: #333333;
+    --actionButton: #0066cc;
+}
+
+.stack {
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    background-color: var(--backgroundSecondry);
+    font-family: 'Poppins', sans-serif;
+    color: #1A1A1A;
+    min-height: 100vh;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+/* ... Header Styling ... */
+nav {
+    text-align: end;
+    padding-block: 1rem;
+    padding-inline: clamp(1rem, 5vw, 2rem);
+}
+
+.historyBtn {
+    width: clamp(1rem, 5vw, 2rem);
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+/* ... Main Calculator Styling ... */
+.calculator {
+    width: min(100%, 75rem);
+    position: fixed;
+    bottom: 0;
+}
+
+.calcBody {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: clamp(.1rem, 1vw, .3rem);
+}
+
+/* .. display styling ... */
+.calcDisplay {
+    font-family: 'Roboto Mono', monospace;
+    text-align: end;
+    padding: clamp(1rem, 5vw, 2rem);
+}
+
+.realExecution {
+    font-size: clamp(2.5rem, 5vw, 3rem);
+}
+
+/* ... buttons styling ... */
+.btn {
+    padding-block: clamp(1rem, 5vw, 1.5rem);
+    background-color: var(--backgroundPrimary);
+    border-radius: .2rem;
+    font-size: 2rem;
+    border: 1px solid lightgrey;
+    transition: 0.15s ease;
+    box-shadow:
+        /* dark shadow (bottom-right) */
+        10px 10px 20px rgba(165, 214, 167, 0.3),
+        -10px -10px 20px #ffffff;
+}
+
+.btn.clicked {
+    box-shadow: inset 5px 5px 0 rgba(165, 214, 167, 0.3),
+        inset -5px -5px 0 #ffffff;
+}
+
+.operator {
+    background-color: var(--backgroundSecondry);
+}
+
+.equalTo {
+    background-color: var(--actionButton);
+    color: var(--backgroundPrimary);
+}
+
+/* ... history box styling...  */
+.history {
+    gap: 1rem;
+    position: fixed;
+    top: 0;
+    right: 0;
+    overflow-y: auto;
+
+    padding: 1rem 2rem;
+    height: 100vh;
+    width: min(80%, 20rem);
+
+    box-shadow: 10px 10px 30px var(--operators);
+    background-color: var(--mainButton);
+    transform: translateX(100%);
+    transition: 0.3s ease;
+}
+
+section.showHistory {
+    transform: translateX(0);
+}
+
+.historyIcon {
+    flex-direction: row;
+    justify-content: space-between;
+}

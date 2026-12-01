@@ -1,0 +1,101 @@
+@font-face {
+    font-family: "logo font";
+    src: url(/assets/rockybilly/Rockybilly.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+
+body{
+    background-color: #F7F7F7;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    /* overflow: hidden; */
+}
+
+/* project section styling */
+#projects{
+    margin-top: 10pc;
+}
+
+h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2.4pc;
+    justify-self: center;
+    margin-bottom: 5pc;
+    box-shadow: 0px 5px 0px 0 #FCBB2E;
+}
+
+.project-card{
+    display: flex;
+    width: 60pc;
+    justify-self: center;
+    
+    box-shadow: 0 0 10pc 0 lightgray;
+    background-color: white;
+    border-radius: 1pc;
+    margin-bottom: 5pc;
+}
+
+.card-left-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3pc;
+    /* align-items: center; */
+}
+
+h3{
+    font-size: 25px;
+    margin-bottom: 1pc;
+}
+
+.project-bio{
+    color: grey;
+    letter-spacing: .5px;
+    margin-bottom: 3pc;
+}
+
+.view-project{
+    font-weight: 600;
+    color: black;
+    background-color: #FCBB2E;
+    box-shadow: 0 0 5px #FCBB2E;
+    border-radius: 2pc;
+    width: fit-content;
+    text-decoration: none;
+    padding: 15px 25px;
+    transition: 0.3s ease-in; 
+}
+
+.view-project:hover{
+    transform: translateY(-3px) scale(1.03);
+    box-shadow:  0 0 2pc 0 #FCBB2E;
+}
+
+.project-image{
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: 0.3s ease;
+}
+
+.project-image:hover{
+    transform: translateY(-1px) scale(1.01);
+}
+
+.right-side-image{
+    border-radius: 0 1pc 1pc 0;
+}
+
+.left-side-image{
+    border-radius: 1pc 0 0 1pc;
+}
+
+
+
+

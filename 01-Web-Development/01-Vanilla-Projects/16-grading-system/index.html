@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="GradeFlow is a modern student grading system for managing subjects, calculating academic performance, and determining grade.">
+    <meta name="author" content="Anees Ul Rehman">
+    <meta property="og:title" content="GradeFlow | Student Grading System">
+    <meta property="og:description"
+        content="Manage subjects, calculate academic performance, and view student grades with GradeFlow.">
+    <meta property="og:type" content="website">
+
+    <!-----  Favicon  ----->
+    <link rel="shortcut icon" href="images/favicon.webp" type="image/webP">
+
+    <!-----  font family  ----->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-----  CSS StyleSheet  ----->
+    <link rel="stylesheet" href="sidebarNavbar.css">
+    <link rel="stylesheet" href="style.css">
+    <title>GradeFlow | Student Grading System</title>
+</head>
+
+<body>
+    <!-----  spinner pageloader  ----->
+    <div class="pageLoader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-----  navbar logo etc  ----->
+    <header>
+        <nav class="stack">
+            <a href="#">
+                <img class="logo" src="images/GradeFlow logo.png" alt="GradeFlow Logo">
+            </a>
+            <div class="navbar stack">
+                <button class="themeToggle" type="button" aria-label="Toggle theme">
+                    <i data-lucide="sun"></i>
+                </button>
+                <div class="profile stack">
+                    <i data-lucide="user-round"></i>
+                    <span class="userName hideUser">Anees Ul Rehamn</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-----  app layout  ----->
+    <div class="appLayout">
+        <!-----  sidebar links  ----->
+        <aside class="stack">
+            <button class="sidebarClose active">
+                <i data-lucide="panel-right-close"></i>
+            </button>
+            <div class="stack">
+                <a class="asideItem" href="#dashboard">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span class="active">Dashboard</span>
+                </a>
+                <a class="asideItem" href="#subTable">
+                    <i data-lucide="book-open"></i>
+                    <span class="active">Subjects</span>
+                </a>
+                <a href="#dashboard" class="asideItem">
+                    <i data-lucide="clipboard-check"></i>
+                    <span class="active">Results</span>
+                </a>
+                <a href="#performance" class="asideItem">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                    <span class="active">Performance</span>
+                </a>
+                <a href="#" class="asideItem">
+                    <i data-lucide="history"></i>
+                    <span class="active">History</span>
+                </a>
+                <a href="#" class="asideItem">
+                    <i data-lucide="settings"></i>
+                    <span class="active">Setting</span>
+                </a>
+            </div>
+        </aside>
+        <!-----  main content of body  ----->
+        <main class="stack">
+            <section class="intro box stack">
+                <h1>Dashboard</h1>
+                <p>Manage subjects, calculate grades and track academic performance.</p>
+            </section>
+            <section id="dashboard" class="infoSummary stack">
+                <div class="form box">
+                    <div class="iconHeading">
+                        <i class="icons" data-lucide="user-round"></i>
+                        <h2>Student Information</h2>
+                    </div>
+                    <form class="studentInfo">
+
+                        <div class="collectData stack">
+                            <label for="studentName">Student Name</label>
+                            <input id="studentName" type="text" placeholder="Enter Student Name">
+                        </div>
+
+                        <div class="collectData stack">
+                            <label for="fatherName">Father Name</label>
+                            <input type="text" id="fatherName" placeholder="Enter Student Father Name">
+                        </div>
+                        <div class="collectData stack">
+                            <label for="class">Class/Grade</label>
+                            <input type="text" id="class" placeholder="Enter Student Class">
+                        </div>
+                        <div class="collectData stack">
+                            <label for="academicTerm">Academic Term</label>
+                            <input type="text" id="academicTerm" placeholder="Enter Academic Term">
+                        </div>
+                        <div class="collectData stack">
+                            <label for="date">Date</label>
+                            <input type="date" id="date">
+                        </div>
+                    </form>
+                </div>
+                <div class="summary box stack">
+                    <div class="iconHeading">
+                        <div class="iconHeading">
+                            <i class="icons" data-lucide="summary"></i>
+                            <h2>Summary</h2>
+                        </div>
+                        <button class="printResult">Print Result</button>
+                    </div>
+                    <div class="summaryBox">
+                        <div class="stack fResult blueBox">
+                            <div>
+                                <i class="icons" data-lucide="zodiac-scorpio"></i>
+                                <p>Total Marks</p>
+                            </div>
+                            <div>
+                                <span class="marksGained">-</span>
+                                <p>Obtained / Total</p>
+                            </div>
+                        </div>
+                        <div class="stack fResult greenBox">
+                            <div>
+                                <i class="percentIcon" data-lucide="badge-percent"></i>
+                                <p>Percentage</p>
+                            </div>
+                            <div>
+                                <span class="totalPercentage">-</span>
+                                <p>Overall Percentage</p>
+                            </div>
+                        </div>
+                        <div class="stack fResult gradeBox">
+                            <div>
+                                <i class="gradeIcon" data-lucide="graduation-cap"></i>
+                                <p>Grade</p>
+                            </div>
+                            <div>
+                                <span class="finalGrade">-</span>
+                                <p>Excellent</p>
+                            </div>
+                        </div>
+                        <div class="stack fResult greenBox">
+                            <div>
+                                <i class="percentIcon" data-lucide="book-check"></i>
+                                <p>Result</p>
+                            </div>
+                            <div>
+                                <span class="finalResult">-</span>
+                                <p>Congratulation!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="subTable" class="subjectTable stack box">
+                <div class="iconHeading">
+                    <div class="iconHeading">
+                        <i class="icons" data-lucide="book-open"></i>
+                        <h2>Subjects</h2>
+                    </div>
+                    <button class="addBtn">
+                        <i data-lucide="plus"></i>
+                        Add Subjects
+                    </button>
+                </div>
+                <div class="tableContainer">
+                    <table>
+                        <thead>
+                            <tr class="theadTr">
+                                <th>#</th>
+                                <th>Subject Name</th>
+                                <th>Obtained Marks</th>
+                                <th>Total Marks</th>
+                                <th>Percentage</th>
+                                <th>Grade</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody class="dynamicTable">
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section id="performance" class="overview stack">
+                <div class="performance stack box">
+                    <div class="iconHeading">
+                        <i class="icons" data-lucide="trending-up"></i>
+                        <h2>Performance Overview</h2>
+                    </div>
+                    <div class="performanceLine stack"></div>
+                </div>
+                <div class="gradingScale box stack">
+                    <div class="iconHeading">
+                        <i class="icons" data-lucide="shield-ellipsis"></i>
+                        <h2>Grade Scale</h2>
+                    </div>
+                    <div class="tableContainer ">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Percentage Range</th>
+                                    <th>Grade</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>90%-100%</td>
+                                    <td>A+</td>
+                                </tr>
+                                <tr>
+                                    <td>80%-89%</td>
+                                    <td>A</td>
+                                </tr>
+                                <tr>
+                                    <td>70%-79%</td>
+                                    <td>B</td>
+                                </tr>
+                                <tr>
+                                    <td>60%-69%</td>
+                                    <td>C</td>
+                                </tr>
+                                <tr>
+                                    <td>50%-59%</td>
+                                    <td>D</td>
+                                </tr>
+                                <tr>
+                                    <td>0%-49%</td>
+                                    <td>F</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="finalResult box stack">
+                    <div class="iconHeading">
+                        <div class="iconHeading">
+                            <i class="icons" data-lucide="trophy"></i>
+                            <h2>Final Result</h2>
+                        </div>
+                        <button class="printResult">Print Result</button>
+                    </div>
+                    <div class="resultCircle stack">
+                        <div class="finalRCircle stack">
+                            <strong class="totalPercentage">---</strong>
+                        </div>
+                        <div class="resultContent stack">
+                            <div>
+                                <span class="finalGrade">----</span>
+                                Grade
+                            </div>
+                            <h3>Excellent Performance <i data-lucide="party-popper"></i></h3>
+                            <p>Great job! Keep up the excellent work.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-----  footer content  ----->
+    <footer class="stack">
+        <p>&copy; 2026 GradeFlow — Student Grading System</p>
+        <p>Developed by <a href="https://github.com/Anees-ul-rehman-1">Anees Ul Rehamn</a></p>
+    </footer>
+
+    <!-- card box model content  -->
+    <div id="resultModel" class="modalOverlay">
+        <div class="modalContent">
+
+            <div class="modalAction noPrint">
+                <button type="button" id="closeModelBtn" class="resultBtns">Close</button>
+                <button type="button" id="directPrintBtn" class="resultBtns">🖨️Print</button>
+                <button type="button" id="downloadPdfBtn" class="resultBtns">📥Download PDF</button>
+            </div>
+
+            <article class="printableCard">
+                <h1 class="resSchoolName">ELSA RESULT CARD</h1>
+                <section class="resstudentInfo">
+                    <div class="bgCorner">
+                        <span class="star">&#9733; &#9733; &#9733;</span>
+                    </div>
+                    <div class="resStudentData">
+                        <div><strong>Name:</strong> <span class="resStuName">_________________</span></div>
+                        <div><strong>Father Name:</strong> <span class="resFatherName">______________</span></div>
+                        <div><strong>Class/Batch:</strong> <span class="resClass">______________</span></div>
+                        <div><strong>Date:</strong> <span class="resDate">__________________</span></div>
+                    </div>
+                </section>
+                <section class="resTable">
+                    <table>
+                        <thead>
+                            <tr class="restheadTr">
+                                <th>#</th>
+                                <th>Subject</th>
+                                <th>Percentage</th>
+                                <th>Obt Marks</th>
+                                <th>Total Marks</th>
+                            </tr>
+                        </thead>
+                        <tbody class="resdynamicTable">
+                        </tbody>
+                    </table>
+                </section>
+                <section class="resFianlResult">
+                    <div class="resStudentData">
+                        <div><strong>Obtained Marks:</strong> <span class="grandObtained">__________</span></div>
+                        <div><strong>Total Marks:</strong> <span class="grandTotal">___________</span></div>
+                        <div><strong>Total Percentage:</strong> <span class="grandPercentage">_________</span></div>
+                        <div><strong>Grade:</strong> <span class="resGrade">_________</span></div>
+                    </div>
+                </section>
+
+                <footer class="cardFooter">
+                    <div class="footerContent">
+                        <h3>Teacher's Feedback:</h3>
+                        <br>
+                        <p>-----------------------------------<br>----------------------------------------
+                            <br>-----------------------------------------------
+                        </p>
+                        <div class="signatures">
+                            <p>Class Teacher Signature</p>
+                            <p>Principal Signature</p>
+                            <p>Parent Signature</p>
+                        </div>
+                    </div>
+                    <div class="resLogo">
+                        <img class="schoolLogo" src="images/elsa logo.jpg" alt="schoolLogo">
+                    </div>
+                </footer>
+            </article>
+        </div>
+    </div>
+
+    <!-- html2canvas: Crisp Screenshot Render karne ke liye -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <!-- jsPDF: Direct Native PDF Banane ke liye -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!----- lucide icon  script files-->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!----- My JS file for interactivity-->
+    <script src="script.js"></script>
+    <!-----  calling lucide icon function to create the icons-->
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

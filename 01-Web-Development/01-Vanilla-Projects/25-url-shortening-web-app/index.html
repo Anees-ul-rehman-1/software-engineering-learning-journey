@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO PRIMARY META TAGS -->
+  <title>Shortly URL Shortening | Frontend Mentor Practice Project</title>
+  <meta name="title" content="Shortly URL Shortening | Frontend Mentor Practice Project">
+  <meta name="description"
+    content="A responsive URL shortening web application built with HTML, JavaScript and Tailwind CSS using the Shortly URL shortening API as a Frontend Mentor practice project.">
+  <meta name="author" content="Anees Ul Rehman">
+  <meta name="keywords"
+    content="Shortly URL shortening, URL shortener, Frontend Mentor, HTML, JavaScript, Tailwind CSS, URL shortening API, responsive web design, frontend practice project">
+  <meta name="robots" content="index, follow">
+
+  <!-- CANONICAL URL -->
+  <link rel="canonical" href="https://shortly-url-shortener-nine.vercel.app/">
+
+  <!-- OPEN GRAPH / FACEBOOK / LINKEDIN -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shortly-url-shortener-nine.vercel.app/">
+  <meta property="og:title" content="Shortly URL Shortening | Frontend Mentor Practice Project">
+  <meta property="og:description"
+    content="A responsive URL shortening web application built with HTML, JavaScript and Tailwind CSS using the Shortly URL shortening API.">
+  <meta property="og:image" content="https://shortly-url-shortener-nine.vercel.app/preview.jpg">
+  <meta property="og:site_name" content="Shortly URL Shortening">
+
+  <!-- TWITTER / X CARD -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shortly URL Shortening | Frontend Mentor Practice Project">
+  <meta name="twitter:description"
+    content="A responsive URL shortening web application built with HTML, JavaScript and Tailwind CSS using the Shortly URL shortening API.">
+  <meta name="twitter:image" content="https://shortly-url-shortener-nine.vercel.app/preview.jpg">
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/src/assets/images/favicon-32x32.png">
+
+  <!-- THEME COLOR -->
+  <meta name="theme-color" content="#fffff">
+
+  <!-- TAILWIND CSS -->
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="font-poppins text-gray-500">
+  <!-- HEADER CONTENT -->
+  <header class="pt-8 px-4 space-y-4 md:flex md:justify-around md:items-start md:px-50">
+    <div class="w-full flex justify-between">
+      <img src="/src/assets/images/logo.svg" alt="Shortly Logo">
+      <button id="menuBtn" type="button" class="w-6 cursor-pointer md:hidden z-30 right-4" aria-label="Menu">
+        <img class="w-full" src="/src/assets/images/menu-svgrepo-com.svg" alt="Menu Icon">
+      </button>
+    </div>
+    <nav id="navLinks" class="z-10 hidden fixed md:relative w-full md:flex">
+      <ul
+        class="text-center font-medium flex flex-col transition bg-primary-purple text-white rounded overflow-hidden md:flex-row md:bg-transparent md:text-gray-400 md:items-center md:gap-5 md:overflow-visible">
+        <li
+          class="border-b-2 border-gray-600 px-8 transition hover:scale-110 md:px-4 md:border-none md:hover:text-black ">
+          <a class="py-4 block md:py-3" href="#">Features</a>
+        </li>
+        <li
+          class="border-b-2 border-gray-600 px-8 transition hover:scale-110 md:px-4 md:border-none md:hover:text-black ">
+          <a class="py-4 block md:py-3" href="#">Pricing</a>
+        </li>
+        <li
+          class="border-b-2 border-gray-600 px-8 transition hover:scale-110 md:px-4 md:border-none md:hover:text-black ">
+          <a class="py-4 block md:py-3" href="#">Resources</a>
+        </li>
+        <li
+          class="border-b-2 border-gray-600 px-8 transition hover:scale-110 md:px-4 md:border-none md:hover:text-black">
+          <button class="py-4 cursor-pointer w-full md:py-3" aria-label="Login">Login</button>
+        </li>
+        <li
+          class="border-b-2 border-gray-600 px-8 transition hover:scale-110 md:px-4 md:border-none bg-primary-blue md:text-white md:rounded-3xl">
+          <button class="py-4 cursor-pointer w-full md:py-3 whitespace-nowrap" aria-label="Sign Up">Sign Up</button>
+        </li>
+
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <section class="gap-10 md:gap-0 flex flex-col md:flex-row-reverse justify-center md:items-center md:pl-50 mb-10">
+      <div class="min-w-1/2 min-h-80 sm:min-h-130 overflow-clip relative">
+        <img class="absolute top-5 -right-25 md:top-15 " src="/src/assets/images/illustration-working.svg"
+          alt="Working Illustration">
+      </div>
+      <div class="px-4 space-y-2 text-center sm:text-start w-full flex flex-col items-center sm:items-start">
+        <h1 class="text-black text-4xl font-bold w-100 sm:text-6xl ">More than just shorter links</h1>
+        <p class="w-60 sm:w-90">Build your brand's recognition and get detailed insights on how your links are
+          performing.</p>
+        <button
+          class="getStarted bg-primary-blue py-4 px-8 mt-3 rounded-3xl text-white font-semibold transition duration-400 hover:-translate-y-2 hover:scale-105">Get
+          started</button>
+      </div>
+    </section>
+    <section id="formSection" class="mx-4 space-y-5 md:px-50 mb-10">
+      <div class="p-10 rounded-2xl bg-primary-purple">
+        <form id="form" class="flex flex-col md:flex-row justify-center items-center gap-5" novalidate>
+          <input id="urlInput" type="url" class="w-full bg-white border p-3 rounded-xl"
+            placeholder="Shorten a link here..." aria-label="shorten link" required aria-describedby="errLine">
+          <button id="shortBtn" type="submit"
+            class="whitespace-nowrap w-full md:w-fit bg-primary-blue p-3 rounded-xl text-white font-semibold transition duration-400 hover:scale-105 hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:scale-100">Shorten
+            it!</button>
+        </form>
+        <p id="errLine" class="text-red-400 text-start pt-2 hidden" role="alert"></p>
+      </div>
+      <div id="resultBox" class="space-y-2"></div>
+    </section>
+    <section class="p-4 space-y-20 md:space-y-10 md:px-50 bg-gray-100 pb-20">
+      <div class="pt-20 space-y-2 text-center flex flex-col items-center">
+        <h2 class="text-black text-3xl font-bold w-100 sm:text-4xl ">Advanced Statistics</h2>
+        <p class="w-90">Track how your links are performing accross the web with our advanced statistics
+          dashboard.</p>
+      </div>
+      <div class="space-y-20 flex flex-col items-center md:flex-row md:gap-10 relative">
+        <div
+          class="h-full w-1 md:h-1 md:w-full  bg-primary-blue absolute -top-110 left-1/2 md:top-1/2 md:-left-140 translate-1/2">
+        </div>
+        <div class="bg-white px-4 pt-20 pb-8 text-center relative max-w-110">
+          <div class="bg-primary-purple w-fit p-4 rounded-full absolute top-0 left-1/2 md:left-1/5 -translate-1/2">
+            <img src="/src/assets/images/icon-brand-recognition.svg" alt="">
+          </div>
+          <h3 class="text-2xl font-semibold text-black">Brand Recognition</h3>
+          <p>Boost your brand recognition with each link. Generic links don't mean a thing. Branded links help instil
+            confidence in your content.</p>
+        </div>
+        <div class="bg-white px-4 pt-20 pb-8 text-center relative max-w-110 md:mt-25">
+          <div class="bg-primary-purple w-fit p-4 rounded-full absolute top-0 left-1/2 md:left-1/5 -translate-1/2">
+            <img src="/src/assets/images/icon-detailed-records.svg" alt="">
+          </div>
+          <h3 class="text-2xl font-semibold text-black">Detailed Records</h3>
+          <p>Gain insights into who is clicking your links. Knowing when and where people engage with your content helps
+            inform better decisions.</p>
+        </div>
+        <div class="bg-white px-4 pt-20 pb-8 text-center relative max-w-110 md:mt-30">
+          <div class="bg-primary-purple w-fit p-4 rounded-full absolute top-0 left-1/2 md:left-1/5 -translate-1/2">
+            <img src="/src/assets/images/icon-fully-customizable.svg" alt="">
+          </div>
+          <h3 class="text-2xl font-semibold text-black">Fully Customizable</h3>
+          <p>Improve brand awareness and content discoverability through customizable links, supercharging audience
+            engagement.</p>
+        </div>
+      </div>
+    </section>
+    <section
+      class="bg-[url('/src/assets/images/bg-shorten-mobile.svg')] bg-cover md:bg-[url('/src/assets/images/bg-shorten-desktop.svg')] bg-primary-purple bg-no-repeat space-y-5 p-20 text-center relative">
+      <h3 class="text-3xl font-semibold text-white">Boost your links today</h3>
+      <button
+        class="getStarted bg-primary-blue py-4 px-10 text-white font-semibold rounded-4xl cursor-pointer hover:opacity-90 hover:scale-105 transition">Get
+        Started</button>
+    </section>
+  </main>
+
+  <!-- TEMPLATE -->
+  <template id="resultTemplate">
+    <div class="resultCard p-3 flex flex-col gap-3 border border-gray-500 rounded-xl md:flex-row justify-between">
+      <p class="resUserUrl border-b p-2 md:border-none"></p>
+      <div class="flex flex-col md:items-center gap-3 md:flex-row">
+        <p class="resShortUrl text-primary-blue"></p>
+        <button
+          class="copyBtn bg-primary-blue p-2 px-4 w-full text-white font-semibold rounded-xl cursor-pointer transition hover:scale-102">Copy</button>
+      </div>
+    </div>
+  </template>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-950 pt-10 space-y-5">
+    <div class="flex flex-col sm:items-start justify-around items-center sm:flex-row gap-4">
+      <svg xmlns="http://www.w3.org/2000/svg" width="121" height="33" class="fill-gray-400">
+        <path
+          d="M16.715 7.932c-.068-.09-.306-.26-.714-.51s-.918-.51-1.53-.782-1.281-.51-2.006-.714a8.005 8.005 0 00-2.176-.306c-1.995 0-2.992.669-2.992 2.006 0 .408.107.748.323 1.02.215.272.532.516.952.731.419.215.946.414 1.58.595l1.406.393.805.219c1.156.317 2.198.663 3.128 1.037.929.374 1.717.839 2.363 1.394a5.647 5.647 0 011.496 2.023c.35.793.527 1.745.527 2.856 0 1.36-.255 2.51-.765 3.451-.51.94-1.185 1.7-2.023 2.278-.84.578-1.802.997-2.89 1.258-1.088.26-2.21.391-3.366.391a19.68 19.68 0 01-5.44-.799c-.884-.26-1.74-.572-2.567-.935A14.358 14.358 0 01.53 22.28l2.448-4.862c.09.113.385.329.884.646.498.317 1.116.635 1.853.952.736.317 1.558.6 2.465.85.906.25 1.824.374 2.754.374 1.972 0 2.958-.6 2.958-1.802 0-.453-.148-.827-.442-1.122-.295-.295-.703-.561-1.224-.799a12.455 12.455 0 00-1.504-.56l-1.702-.495-.976-.288c-1.111-.34-2.074-.708-2.89-1.105-.816-.397-1.49-.856-2.023-1.377a5.003 5.003 0 01-1.19-1.802c-.261-.68-.391-1.473-.391-2.38 0-1.27.238-2.391.714-3.366a7.266 7.266 0 011.938-2.465 8.435 8.435 0 012.839-1.513c1.076-.34 2.215-.51 3.417-.51.838 0 1.666.08 2.482.238.816.159 1.598.363 2.346.612.748.25 1.445.533 2.09.85.647.317 1.242.635 1.786.952l-2.448 4.624zM40.139 25h-5.44V14.97c0-1.156-.227-2.006-.68-2.55-.454-.544-1.077-.816-1.87-.816-.318 0-.663.074-1.037.221a4.173 4.173 0 00-1.088.646 5.827 5.827 0 00-.97 1.003 4.4 4.4 0 00-.68 1.292V25h-5.44V.18h5.44v9.962a6.786 6.786 0 012.602-2.465c1.076-.578 2.26-.867 3.553-.867 1.201 0 2.17.21 2.907.629.736.42 1.303.952 1.7 1.598.396.646.663 1.371.799 2.176.136.805.204 1.592.204 2.363V25zm12.34.34c-1.519 0-2.873-.25-4.063-.748-1.19-.499-2.193-1.173-3.01-2.023a8.54 8.54 0 01-1.852-2.958 9.97 9.97 0 01-.63-3.519c0-1.224.21-2.397.63-3.519a8.54 8.54 0 011.853-2.958c.816-.85 1.819-1.53 3.009-2.04s2.544-.765 4.063-.765c1.519 0 2.867.255 4.046.765 1.179.51 2.176 1.19 2.992 2.04a8.754 8.754 0 011.87 2.958 9.736 9.736 0 01.646 3.519 9.97 9.97 0 01-.63 3.519 8.54 8.54 0 01-1.852 2.958c-.816.85-1.82 1.524-3.01 2.023-1.19.499-2.543.748-4.062.748zM48.5 16.092c0 1.405.374 2.533 1.122 3.383.748.85 1.7 1.275 2.856 1.275a3.59 3.59 0 001.564-.34c.476-.227.89-.544 1.24-.952a4.57 4.57 0 00.834-1.479 5.632 5.632 0 00.306-1.887c0-1.405-.374-2.533-1.122-3.383-.748-.85-1.689-1.275-2.822-1.275a3.702 3.702 0 00-2.84 1.292 4.57 4.57 0 00-.832 1.479 5.632 5.632 0 00-.306 1.887zm27.776-4.284c-1.315.023-2.505.238-3.57.646-1.065.408-1.836 1.02-2.312 1.836V25h-5.44V7.15h4.998v3.604c.612-1.201 1.4-2.142 2.363-2.822.963-.68 1.989-1.031 3.077-1.054h.544c.113 0 .227.011.34.034v4.896zm14.074 12.24a21.71 21.71 0 01-2.567.884c-.963.272-1.932.408-2.907.408-.68 0-1.32-.085-1.92-.255a4.286 4.286 0 01-1.582-.816c-.453-.374-.81-.867-1.07-1.479-.262-.612-.392-1.349-.392-2.21v-9.316h-2.278V7.15h2.278V1.472h5.44V7.15h3.638v4.114h-3.638v7.446c0 .59.147 1.014.442 1.275.295.26.669.391 1.122.391.408 0 .827-.068 1.258-.204.43-.136.805-.283 1.122-.442l1.054 4.318zM92.627.18h5.44v18.462c0 1.36.578 2.04 1.734 2.04.272 0 .572-.04.901-.119.329-.08.63-.198.901-.357l.714 4.08c-.68.317-1.462.567-2.346.748-.884.181-1.711.272-2.482.272-1.564 0-2.765-.408-3.604-1.224-.839-.816-1.258-1.995-1.258-3.536V.18zm11.456 27.506c.454.159.879.272 1.275.34a6.4 6.4 0 001.071.102c.658 0 1.168-.227 1.53-.68.363-.453.692-1.27.986-2.448l-6.8-17.85h5.61l4.148 13.192 3.57-13.192h5.1l-6.8 20.74a7.106 7.106 0 01-2.55 3.587c-1.224.918-2.674 1.377-4.352 1.377a8.17 8.17 0 01-1.377-.119 7.516 7.516 0 01-1.41-.391v-4.658z" />
+      </svg>
+
+      <div class="flex flex-col sm:flex-row gap-10 items-center sm:items-start">
+        <div class="flex flex-col gap-10 sm:flex-row">
+          <div class="grid gap-3 text-center sm:text-start">
+            <strong class="text-white">Features</strong>
+            <ul class="grid space-y-1">
+              <li>
+                <a href="#" class="hover:text-primary-blue">Link Shortening</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-primary-blue">Branded Links</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-primary-blue">Analytics</a>
+              </li>
+            </ul>
+          </div>
+          <div class="grid gap-3 text-center sm:text-start">
+            <strong class="text-white">Resources</strong>
+            <ul class="grid space-y-1">
+              <li>
+                <a href="#" class="hover:text-primary-blue">Blog</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-primary-blue">Developers</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-primary-blue">Support</a>
+              </li>
+            </ul>
+          </div>
+          <div class="grid gap-3 text-center sm:text-start">
+            <strong class="text-white">Company</strong>
+            <ul class="grid space-y-1">
+              <li>
+                <a href="#" class="hover:text-primary-blue">About</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-primary-blue">Our Team</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-primary-blue">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-5 sm:mt-0 flex gap-10 sm:gap-3 justify-center">
+          <a href="https://facebook.com" target="_blank" class="hover:-translate-y-2 transition">
+            <img src="/src/assets/images/icon-facebook.svg" alt="facebook">
+          </a>
+          <a href="https://instagram.com" target="_blank" class="hover:-translate-y-2 transition">
+            <img src="/src/assets/images/icon-instagram.svg" alt="instagram">
+          </a>
+          <a href="https://pinterest.com" target="_blank" class="hover:-translate-y-2 transition">
+            <img src="/src/assets/images/icon-pinterest.svg" alt="pinterest">
+          </a>
+          <a href="https://x.com" target="_blank" class="hover:-translate-y-2 transition">
+            <img src="/src/assets/images/icon-twitter.svg" alt="twitter">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <p class="p-3 border-t border-gray-700 text-center">
+      Challenge by <a class="text-primary-blue" target="_blank"
+        href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a class="text-primary-blue" target="_blank" href="https://github.com/Anees-ul-rehman-1">Anees Ul
+        Rehman</a>.
+    </p>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

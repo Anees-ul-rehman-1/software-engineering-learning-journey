@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Node (in case any tooling gets added later)
+node_modules/
+npm-debug.log
+
+# Environment files
+.env
