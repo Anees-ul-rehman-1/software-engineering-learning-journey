@@ -1,78 +1,80 @@
 # Web Development
 
-My learning progress and independent projects across different web development technologies.
+My structured learning progress and practical projects across core and modern web development technologies.
 
 ## Featured Projects
 
-A selection of my best projects, highlighting practical skills and problem-solving.
+A selection of my standout builds highlighting UI craftsmanship, DOM logic, state management, and API integration.
 
-| Project | Technology | GitHub | Live Demo |
-|---|---|---|---|
-| Grade Flow | [GitHub](https://github.com/Anees-ul-rehman-1/gradeflow-webApplication) | [Live link](https://advice-generator-app-zeta-gray.vercel.app/) |
-| Age Calculator | [GitHub](https://github.com/Anees-ul-rehman-1/age-calculator-webApplication) | [Live link](https://age-calculator-one-drab.vercel.app/) |
-| String Lab | [GitHub](https://github.com/Anees-ul-rehman-1/stringLab-webApp) | [Live link](https://string-lab-web-app.vercel.app/) |
-| Guess My Number | [GitHub](https://github.com/Anees-ul-rehman-1/guess-my-number-game) | [Live link](https://guess-my-number-game-chi-eight.vercel.app/) |
+| Project | Tech Stack | Source Folder | Live Demo |
+| :--- | :--- | :--- | :--- |
+| Student Record Manager | HTML, CSS, JavaScript | [Folder](./01-Vanilla-Projects/21-student-record-manager) | — |
+| Grade Flow | HTML, CSS, JavaScript | [Folder](./01-Vanilla-Projects/16-grading-system) | — |
+| Shortly URL Shortener | HTML, CSS, JavaScript, API | [Folder](./01-Vanilla-Projects/25-url-shortening-web-app) | — |
+| String Lab | HTML, CSS, JavaScript | [Folder](./01-Vanilla-Projects/17-string-utility-toolkit) | — |
 
+## Technologies & Learning Modules
 
-## Technologies
-
-- HTML
-- CSS
-- Tailwind CSS
-- JavaScript
-- React
-- Backend Development
-
-## Projects
-
-### 1. HTML & CSS Projects
-
-| Project | GitHub Repository | Live Demo |
-|---|---|---|
-| Social Link Component | [GitHub](https://github.com/Anees-ul-rehman-1/frontend-mentor-social-links-profile) | [Live link](https://social-links-profile-frontend-mento.netlify.app/) |
-| Recipe Page Main | [GitHub](https://github.com/Anees-ul-rehman-1/RECIPE-PAGE-MAIN) | [Live link](https://recipe-page-frontend-mentor1.netlify.app/) |
-| Uber Eats Landing Page | [GitHub](https://github.com/Anees-ul-rehman-1/Uber-Eats-Pakistan-Clone) | [Live link](https://ubereatspakistan.netlify.app/) |
-| Demo Portfolio | [GitHub](https://github.com/Anees-ul-rehman-1/Demo-portfolio) | [Live link](https://aliza-personal-portfolio.netlify.app/) |
-| Profile Card Component | [GitHub](https://github.com/Anees-ul-rehman-1/Profile-card-component) | [Live link](https://profile-card-component-frontend-mento.netlify.app/) |
-| Stats Preview Card | [GitHub](https://github.com/Anees-ul-rehman-1/Stats-preview-card) | [Live link](https://stats-preview-card-frontend-mentor2.netlify.app/) |
-| Blog Preview Card | [GitHub](https://github.com/Anees-ul-rehman-1/Blog-Preview-card) | [Live link](https://blog-preview-card-frontend-mentor1.netlify.app/) |
-| Clipboard Landing Page | [GitHub](https://github.com/Anees-ul-rehman-1/clipboard-landing-page) | [Live link](https://clipboard-landing-page-frontend-mento.netlify.app/) |
-| Fylo Data Storage Component | [GitHub](https://github.com/Anees-ul-rehman-1/fylo-data-storage-component) | [Live link](https://fylo-data-storage-component01.netlify.app/) |
-| Grid Landing Page | [GitHub](https://github.com/Anees-ul-rehman-1/grid-landing-page) | [Live link](https://grid-landing-page-frontend-mentor.netlify.app/) |
-| NFT Preview Card | [GitHub](https://github.com/Anees-ul-rehman-1/NFT-preview-card-component) | [Live link](https://nft-preview-card-component-frontend-m.netlify.app/) |
-| Order Summary Component | [GitHub](https://github.com/Anees-ul-rehman-1/Order-summary-componnent) | [Live link](https://order-summary-component-solution-fron.netlify.app/) |
-| Product Preview Card | [GitHub](https://github.com/Anees-ul-rehman-1/product-preview-card-component) | [Live link](https://product-preview-card-component-3.netlify.app/) |
-| QR Code Component | [GitHub](https://github.com/Anees-ul-rehman-1/QR-code-component) | [Live link](https://qr-code-component4.netlify.app/) |
-| Calculator | [GitHub](https://github.com/Anees-ul-rehman-1/calculator) | [Live link](https://calculator-eight-zeta-71.vercel.app/) |
-| To Do List | [GitHub](https://github.com/Anees-ul-rehman-1/to-do-list-app) | [Live link](https://to-do-list-app-blue-six.vercel.app/) |
-| Palindrome Checker | [GitHub](https://github.com/Anees-ul-rehman-1/word-counter-palindrome-checker) | [Live link](https://word-counter-palindrome-checker.vercel.app/) |
-|Rock Paper Scissors | [GitHub](https://github.com/Anees-ul-rehman-1/rock-paper-scissors) | [Live link](https://rock-paper-scissors-brown-two.vercel.app/) |
-| Student Record Manager | [GitHub](https://github.com/Anees-ul-rehman-1/student-record-manager) | [Live link](https://student-record-manager-nine.vercel.app/) |
-| Ping Coming Soon Page | [GitHub](https://github.com/Anees-ul-rehman-1/ping-coming-soon-page) | [Live link](https://ping-coming-soon-page-opal.vercel.app/) |
-| Intro Sign Up Form | [GitHub](https://github.com/Anees-ul-rehman-1/intro-component-with-signup-form-master) | [Live link](https://intro-component-with-signup-form-ma-theta.vercel.app/) |
-| Shortly URL Shortener | [GitHub](https://github.com/Anees-ul-rehman-1/shortly-url-shortener) | [Live link](https://shortly-url-shortener-nine.vercel.app/) |
-| Room Homepage | [GitHub](https://github.com/Anees-ul-rehman-1/room-homepage) | [Live link](https://room-homepage-liard-delta.vercel.app/) |
-| Advice Generator | [GitHub](https://github.com/Anees-ul-rehman-1/advice-generator-app) | [Live link](https://gradeflow-web-application.vercel.app/) |
-| Grade Flow | [GitHub](https://github.com/Anees-ul-rehman-1/gradeflow-webApplication) | [Live link](https://gradeflow-web-application.vercel.app/) |
-| Age Calculator | [GitHub](https://github.com/Anees-ul-rehman-1/age-calculator-webApplication) | [Live link](https://age-calculator-one-drab.vercel.app/) |
-| String Lab | [GitHub](https://github.com/Anees-ul-rehman-1/stringLab-webApp) | [Live link](https://string-lab-web-app.vercel.app/) |
-| Guess My Number | [GitHub](https://github.com/Anees-ul-rehman-1/guess-my-number-game) | [Live link](https://guess-my-number-game-chi-eight.vercel.app/) |
-
-### 2. JavaScript Projects
-
-| Project | GitHub Repository | Live Demo |
-|---|---|---|
-| Project Name | Repository Link | Not Deployed |
-
-### 3. React Projects
-
-Projects will be added as they are completed.
-
-### 4. Backend Projects
-
-Projects will be added as they are completed.
+- **Core:** HTML5, CSS3, Tailwind CSS, JavaScript (ES6+)
+- **Upcoming:** React, Next.js, Node.js, Databases & Full-Stack Architecture
+- **Notes & Practice:** [HTML](./04-HTML-Learning) · [CSS](./05-CSS-Learning) · [JavaScript](./06-JavaScript-Learning) · [Tailwind CSS](./07-TailwindCSS-Learning)
 
 ---
 
-**Note:** Each project is maintained in its own independent GitHub repository. This README serves as a central directory for my web development projects.
+## Projects Directory
 
+*Note: Newer projects are added at the top of each table as builds are completed.*
+
+### 1. Vanilla Projects (HTML, CSS, Tailwind & JavaScript)
+
+> Explore full folder details in [01-Vanilla-Projects](./01-Vanilla-Projects).
+
+| Project | Tech Stack | Source Folder | Live Demo |
+| :--- | :--- | :--- | :--- |
+| Advice Generator App | HTML, CSS, JS, API | [Folder](./01-Vanilla-Projects/27-advice-generator-app) | — |
+| Room Homepage | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/26-room-homepage) | — |
+| URL Shortening Web App (Shortly) | HTML, CSS, JS, API | [Folder](./01-Vanilla-Projects/25-url-shortening-web-app) | — |
+| Intro Signup Form | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/24-intro-signup-form) | — |
+| Ping Coming Soon Page | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/23-ping-coming-soon-page) | — |
+| Rock Paper Scissors Game | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/22-rock-paper-scissors-game) | — |
+| Student Record Manager | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/21-student-record-manager) | — |
+| Word Counter & Palindrome Checker | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/20-word-counter-palindrome-checker) | — |
+| Age Calculator App | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/19-age-calculator-app) | — |
+| To-Do List App | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/18-todo-list-app) | — |
+| String Utility Toolkit (String Lab) | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/17-string-utility-toolkit) | — |
+| Grading System (Grade Flow) | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/16-grading-system) | — |
+| Calculator | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/15-calculator) | — |
+| Number Guessing Game | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/14-number-guessing-game) | — |
+| Uber Eats Clone | HTML, CSS / Tailwind | [Folder](./01-Vanilla-Projects/13-uber-eats-clone) | — |
+| Personal Portfolio | HTML, CSS, JS | [Folder](./01-Vanilla-Projects/12-personal-portfolio) | — |
+| Stats Preview Card | HTML, CSS | [Folder](./01-Vanilla-Projects/11-stats-preview-card) | — |
+| Social Links Profile | HTML, CSS | [Folder](./01-Vanilla-Projects/10-social-links-profile) | — |
+| Recipe Page | HTML, CSS | [Folder](./01-Vanilla-Projects/09-recipe-page) | — |
+| QR Code Component | HTML, CSS | [Folder](./01-Vanilla-Projects/08-qr-code-component) | — |
+| Product Preview Card Component | HTML, CSS | [Folder](./01-Vanilla-Projects/07-product-preview-card-component) | — |
+| Order Summary Component | HTML, CSS | [Folder](./01-Vanilla-Projects/06-order-summary-component) | — |
+| NFT Preview Card Component | HTML, CSS | [Folder](./01-Vanilla-Projects/05-nft-preview-card-component) | — |
+| Grid Landing Page | HTML, CSS | [Folder](./01-Vanilla-Projects/04-grid-landing-page) | — |
+| Fylo Data Storage Component | HTML, CSS | [Folder](./01-Vanilla-Projects/03-fylo-data-storage-component) | — |
+| Clipboard Landing Page | HTML, CSS | [Folder](./01-Vanilla-Projects/02-clipboard-landing-page) | — |
+| Blog Preview Card | HTML, CSS | [Folder](./01-Vanilla-Projects/01-blog-preview-card) | — |
+
+### 2. React & Next.js Projects
+
+> Folder: [02-React-NextJS-Projects](./02-React-NextJS-Projects) *(Upcoming — will move to the top as builds are completed)*
+
+| Project | Tech Stack | Source Folder | Live Demo |
+| :--- | :--- | :--- | :--- |
+| *Upcoming Project* | React, Next.js, Tailwind CSS | — | — |
+
+### 3. Full-Stack Projects
+
+> Folder: [03-Full-Stack-Projects](./03-Full-Stack-Projects) *(Planned — will move to the top as builds are completed)*
+
+| Project | Tech Stack | Source Folder | Live Demo |
+| :--- | :--- | :--- | :--- |
+| *Upcoming Project* | Next.js, Backend, Database | — | — |
+
+---
+
+**Structure Note:** All foundational and sprint projects are organized inside this repository for clean tracking, while major standalone products and capstone builds are maintained in dedicated repositories.
