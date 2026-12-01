@@ -79,4 +79,4 @@ A selection of my standout builds highlighting UI craftsmanship, DOM logic, stat
 
 **Structure Note:** All foundational and sprint projects are organized inside this repository for clean tracking, while major standalone products and capstone builds are maintained in dedicated repositories.
 
-> Back to [Software Engineering Main Directory](..)
+> [← Back to Software Engineering Main Directory](..)

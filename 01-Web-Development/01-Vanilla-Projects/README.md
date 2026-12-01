@@ -43,4 +43,4 @@ A collection of foundational frontend and interactive web applications built usi
 | Blog Preview Card | HTML, CSS | [Folder](./01-blog-preview-card) | *Add Link* |
 
 <!-- > Back to [Web Development Main Directory](../README.md) -->
-> Back to [Web Development Main Directory](..)
+> [← Back to Web Development Main Directory](..)
