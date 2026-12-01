@@ -28,4 +28,7 @@ This is solution to the [Blog preview card challenge on Frontend Mentor](https:/
 ## [Author](#author)
 - Name: Anees Ul Rehman
 - [Frontend Mentor Profile](https://www.frontendmentor.io/profile/Anees-ul-rehman-1)
-- [GitHub Profile](https://github.com/Anees-ul-rehman-1)
+- [GitHub Profile](https://github.com/Anees-ul-rehman-1) Back to [Software Engineering Main Directory](..)
+
+
+> Back to [Vanilla Projects Main Directory](..)

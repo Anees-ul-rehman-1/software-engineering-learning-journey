@@ -19,3 +19,4 @@ New topics and technologies will be added as I expand my knowledge.
 ---
 
 *Part of my Software Engineering Learning Journey.*
+> Back to [Software Engineering Main Directory](..)
