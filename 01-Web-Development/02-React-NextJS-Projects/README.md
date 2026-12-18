@@ -15,4 +15,4 @@ Component-driven frontend applications built with **React, Next.js, and Tailwind
 | :--- | :--- | :--- | :--- |
 | *Upcoming Project* | React, Tailwind CSS | — | *In Progress* |
 
-> Back to [Web Development Main Directory](..)
+> [← Back to Software Engineering Main Directory](..)
