@@ -15,4 +15,4 @@ End-to-end web applications combining modern frontends with **backend APIs, data
 | :--- | :--- | :--- | :--- |
 | *Upcoming Project* | Next.js, Backend, DB | — | *Planned* |
 
-> [← Back to Software Engineering Main Directory](..)
+> [← Back to Web Development Main Directory](..)

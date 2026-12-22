@@ -16,4 +16,4 @@ All chapters are organized into separate folders with their respective practice 
 
 ---
 *Part of my Software Engineering Learning Journey.*
-> [← Back to Software Engineering Main Directory](..)
+> [← Back to Web Development Main Directory](..)

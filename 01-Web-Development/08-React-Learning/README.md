@@ -19,4 +19,4 @@ All chapters and projects are organized into separate folders with their respect
 
 *Part of my Software Engineering Learning Journey.*
 
-> [← Back to Software Engineering Main Directory](..)
+> [← Back to Web Development Main Directory](..)
