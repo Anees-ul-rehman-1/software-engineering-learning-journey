@@ -1,0 +1,8 @@
+# DevJobs
+
+> Developer job board built with React, Tailwind CSS, and TanStack Query.
+
+## Pages
+
+- [All Jobs](/): Browse and filter open developer positions by role, skill, and work mode.
+- [Saved Jobs](/): View developer positions bookmarked in the browser.
