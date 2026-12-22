@@ -1,45 +1,23 @@
-import { useState, useEffect } from "react";
-import { UserDetails } from "./UserDetails.jsx";
+import { Link } from "react-router-dom";
+import { useTheme } from "./ThemeContext";
+import { useFetch } from "./useFetch.js";
+
 
 function UserList() {
-    const [data, setData] = useState([]);
-    const [isLoading, setIsLoading] = useState(true);
-    const [error, setError] = useState(null);
-    const [selectedId, setSelectedId] = useState(null);
-
-    useEffect(() => {
-        async function load() {
-            try {
-                const res = await fetch("https://jsonplaceholder.typicode.com/users");
-                if (!res.ok) throw new Error(`HTTP error: ${res.status}`);
-
-                const users = await res.json();
-                setData(users);
-            } catch (err) {
-                setError(err.message);
-            } finally {
-                setIsLoading(false);
-            }
-        }
-        load();
-    }, []);
+    const { data, isLoading, error } = useFetch("https://jsonplaceholder.typicode.com/users");
+    const { theme } = useTheme();
 
     if (isLoading) return <p>Loading . . .</p>;
     if (error) return <p>Error: {error}</p>
 
     return <>
-        <ul className="space-y-3">
+        <ul className={theme === 'dark' ? 'bg-gray-900 text-white px-6 min-h-screen space-y-3 pt-10' : 'bg-white text-black px-6 min-h-screen space-y-3 pt-10'}>
             {data.map(user => (
                 <li key={user.id}>
-                    <button
-                        onClick={() => setSelectedId(user.id)}
-                    >
-                        User: {user.id}----{user.name}
-                    </button>
+                    <Link to={`/users/${user.id}`}>{user.name}</Link>
                 </li>
             ))}
         </ul>
-        <UserDetails id={selectedId} />
     </>
 }
 

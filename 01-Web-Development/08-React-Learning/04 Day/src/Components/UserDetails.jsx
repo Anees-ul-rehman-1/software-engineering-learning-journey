@@ -1,50 +1,32 @@
-import { useState, useEffect } from "react";
+;
+import { useParams, useNavigate } from "react-router-dom";
+import { useTheme } from "./ThemeContext";
+import { useFetch } from "./useFetch.js";
 
-function UserDetails({ id }) {
-    const [userDetail, setUserDetail] = useState(null);
-    const [isLoading, setIsLoading] = useState(false);
-    const [error, setError] = useState(null);
+function UserDetails() {
+    const { id } = useParams();
+    const navigate = useNavigate();
+    const { theme } = useTheme();
+    const { data, isLoading, error } = useFetch(`https://jsonplaceholder.typicode.com/users/${id}`);
 
-    useEffect(() => {
-        if (id == null) return;
-
-        const controller = new AbortController();
-
-        async function fetchDetails() {
-            setIsLoading(true);
-            setError(null);
-
-            try {
-                const res = await fetch(`https://jsonplaceholder.typicode.com/users/${id}`, { signal: controller.signal });
-                if (!res.ok) throw new Error("Can't find user");
-
-                const data = await res.json();
-                setUserDetail(data);
-            } catch (err) {
-                if (err.name !== "AbortError") {
-                    setError(err.message);
-                }
-            } finally {
-                if (!controller.signal.aborted) {
-                    setIsLoading(false);
-                }
-            }
-        }
-        fetchDetails();
-
-        return () => controller.abort();
-    }, [id]);
 
     if (isLoading) return <p>Loading . . .</p>
     if (error) return <p>Error: {error}</p>
-    if (!userDetail) return null;
 
     return <>
-        <div>
-            <p>UserId: {userDetail.id}</p>
-            <p>UserName: {userDetail.name}</p>
-            <p>UserEmail: {userDetail.email}</p>
-            <p>UserPhone: {userDetail.phone}</p>
+        <div className={theme === 'dark' ? 'bg-gray-900 text-white min-h-screen p-6' : 'bg-white text-black min-h-screen p-6'}>
+            <br />
+            <button onClick={() => navigate("/users")}>All Users</button>
+            <br />
+            <button onClick={() => navigate(-1)}>Back</button>
+
+            <h1 className="text-xl font-semibold">UserDetails Page</h1>
+            <br />
+            <br />
+            <p>UserId: {data.id}</p>
+            <p>UserName: {data.name}</p>
+            <p>UserEmail: {data.email}</p>
+            <p>UserPhone: {data.phone}</p>
         </div>
     </>
 }
