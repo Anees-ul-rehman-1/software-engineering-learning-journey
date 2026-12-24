@@ -1,4 +1,4 @@
-import { useTheme } from '../hooks/useTheme';
+import { useTheme } from '../hooks/useTheme.js';
 
 const NAV_ITEMS = [
     { id: "jobs", label: "All Jobs" },
