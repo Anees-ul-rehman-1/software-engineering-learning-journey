@@ -25,7 +25,16 @@ A selection of my standout builds highlighting UI craftsmanship, DOM logic, stat
 
 *Note: Newer projects are added at the top of each table as builds are completed.*
 
-### 1. Vanilla Projects (HTML, CSS, Tailwind & JavaScript)
+### 2. React & Next.js Projects
+
+> Folder: [02-React-NextJS-Projects](./02-React-NextJS-Projects)
+
+| Project | Tech Stack | Source Folder | Live Demo |
+| :--- | :--- | :--- | :--- |
+| TaskFlow | React | [Folder](./02-React-NextJS-Projects/01-taskflow) | [Live link](https://taskflow.aneesulrehmanpc.workers.dev/) |
+
+
+### 2. Vanilla Projects (HTML, CSS, Tailwind & JavaScript)
 
 > Explore full folder details in [01-Vanilla-Projects](./01-Vanilla-Projects).
 
@@ -59,13 +68,6 @@ A selection of my standout builds highlighting UI craftsmanship, DOM logic, stat
 | Clipboard Landing Page | HTML, CSS | [Folder](./01-Vanilla-Projects/02-clipboard-landing-page) | [Live link](https://clipboard-landing-page-eta-swart.vercel.app/) |
 | Blog Preview Card | HTML, CSS | [Folder](./01-Vanilla-Projects/01-blog-preview-card) | [Live link](https://software-engineering-learning-journ.vercel.app/) |
 
-### 2. React & Next.js Projects
-
-> Folder: [02-React-NextJS-Projects](./02-React-NextJS-Projects) *(Upcoming — will move to the top as builds are completed)*
-
-| Project | Tech Stack | Source Folder | Live Demo |
-| :--- | :--- | :--- | :--- |
-| *Upcoming Project* | React, Next.js, Tailwind CSS | — | — |
 
 ### 3. Full-Stack Projects
 
