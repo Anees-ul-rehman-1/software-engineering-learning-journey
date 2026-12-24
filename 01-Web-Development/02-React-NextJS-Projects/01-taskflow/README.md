@@ -56,36 +56,9 @@ src/
   main.jsx
 ```
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js 20 or later
-- npm
-
-### Installation
-
-```bash
-git clone https://github.com/Anees-ul-rehman-1/software-engineering-learning-journey.git
-cd software-engineering-learning-journey/01-Web-Development/02-React-NextJS-Projects/01-taskflow
-npm install
-npm run dev
-```
-
-The app will be available at `http://localhost:5173`.
-
-### Available Scripts
-
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the development server |
-| `npm run build` | Create a production build |
-| `npm run preview` | Preview the production build locally |
-| `npm run lint` | Run ESLint |
-
 ## Live Demo
 
-[Live Demo](ADD-YOUR-LIVE-DEMO-LINK-HERE)
+[Live Demo](https://taskflow.aneesulrehmanpc.workers.dev/)
 
 ## Future Improvements
 
@@ -97,4 +70,4 @@ The app will be available at `http://localhost:5173`.
 
 This project is licensed under the MIT License. See the [LICENSE](./LICENSE) file for details.
 
-[← Back to React Projects](https://github.com/Anees-ul-rehman-1/software-engineering-learning-journey/blob/main/01-Web-Development/02-React-NextJS-Projects)
+[← Back to React Projects](..)
