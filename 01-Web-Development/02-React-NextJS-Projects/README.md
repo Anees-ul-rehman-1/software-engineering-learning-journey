@@ -13,6 +13,6 @@ Component-driven frontend applications built with **React, Next.js, and Tailwind
 
 | Project | Tech Stack | Source Folder | Live Demo |
 | :--- | :--- | :--- | :--- |
-| *Upcoming Project* | React, Tailwind CSS | — | *In Progress* |
+| TaskFlow | React | [Folder](./02-React-NextJS-Projects/01-taskflow) | [Live link](https://taskflow.aneesulrehmanpc.workers.dev/) |
 
 > [← Back to Web Development Main Directory](..)
