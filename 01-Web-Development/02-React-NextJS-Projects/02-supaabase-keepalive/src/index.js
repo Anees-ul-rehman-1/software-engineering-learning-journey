@@ -4,7 +4,7 @@ export default {
             `${env.SUPABASE_URL}/rest/v1/tasks?select=id&limit=1`,
             {
                 headers: {
-                    apiKey: env.SUPABASE_PUBLISHABLE_KEY,
+                    apikey: env.SUPABASE_PUBLISHABLE_KEY,
                     Authorization: `Bearer ${env.SUPABASE_PUBLISHABLE_KEY}`,
                 },
             }
