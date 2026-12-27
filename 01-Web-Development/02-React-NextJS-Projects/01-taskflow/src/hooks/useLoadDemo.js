@@ -6,20 +6,18 @@ async function getDemoTask() {
     return res.json();
 }
 
-export function useLoadDemo(setTasks) {
+export function useLoadDemo(onAddTask) {
     const { mutate, isPending, error } = useMutation({
         mutationFn: getDemoTask,
-        onSuccess: (data) => {
-            const formatted = data.todos.map((item) => ({
-                id: `demo-${item.id}`,
-                title: item.todo,
-                description: "Imported demo task from API",
-                category: "Demo",
-                status: item.completed ? "Done" : "Open",
-                createdAt: new Date().toISOString(),
-            }))
-            setTasks(formatted);
+
+        onSuccess: async (data) => {
+            await Promise.all(
+                data.todos.map((item) =>
+                    onAddTask({ title: item.todo, description: "Imported demo task from API", category: "Demo" })
+                )
+            )
         },
+
         onError: (err) => console.error(err)
 
     })

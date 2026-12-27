@@ -59,7 +59,7 @@ export function TaskDetails({ tasks, handleToggle, handleDlt }) {
                             <div className="flex items-center gap-2">
                                 <Calendar size={15} />
                                 <span>Created: </span>
-                                {formatDate(task.createdAt)}
+                                {formatDate(task.created_at)}
                             </div>
                         </div>
 

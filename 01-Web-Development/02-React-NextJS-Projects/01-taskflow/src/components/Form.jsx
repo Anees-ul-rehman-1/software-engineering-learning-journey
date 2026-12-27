@@ -38,12 +38,9 @@ export function Form({ onAddTask }) {
         }
 
         onAddTask({
-            id: crypto.randomUUID(),
             title: cleanTitle,
             description: task.description.trim(),
-            category: task.category,
-            status: "Open",
-            createdAt: new Date().toISOString(),
+            category: task.category
         });
 
         setTask(INITIAL_TASK);

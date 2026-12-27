@@ -14,29 +14,22 @@ const FILTERS = [
 ]
 
 
-export function Home({ tasks, setTasks, handleToggle, handleDlt }) {
+export function Home({ tasks, onAddTask, handleToggle, handleDlt }) {
     const [search, setSearch] = useState("");
     const [status, setStatus] = useState("all");
-    const { isLoadingDemo, fetchDemo } = useLoadDemo(setTasks);
+    const { isLoadingDemo, fetchDemo } = useLoadDemo(onAddTask);
 
     const query = search.trim().toLowerCase();
     const filteredTask = tasks.filter(task => {
         const matchesStatus = status === "all" || task.status === status;
-        const matchesSearch = task.title.toLowerCase().includes(query) || task.description.toLowerCase().includes(query) || task.category.toLowerCase().includes(query);
+        const matchesSearch = task.title.toLowerCase().includes(query) || (task.description ?? "").toLowerCase().includes(query) || task.category.toLowerCase().includes(query);
         return matchesStatus && matchesSearch;
     });
-
-
-    function addTask({ id, title, description, category, status, createdAt }) {
-        setTasks(prev => ([...prev, { id: id, title: title, description: description, category: category, status: status, createdAt: createdAt }]));
-    }
 
     function handleChange(e) {
         const { value } = e.target;
         setSearch(value);
     }
-
-
 
     return (
         <>
@@ -53,7 +46,7 @@ export function Home({ tasks, setTasks, handleToggle, handleDlt }) {
             </section>
 
             <section className="w-full sm:w-[80%] mx-auto flex flex-col gap-4 px-4 sm:p-0">
-                <Form onAddTask={addTask} />
+                <Form onAddTask={onAddTask} />
             </section>
 
             <section className="w-full sm:w-[80%] mx-auto flex flex-wrap justify-between gap-3 px-4 sm:p-0">
