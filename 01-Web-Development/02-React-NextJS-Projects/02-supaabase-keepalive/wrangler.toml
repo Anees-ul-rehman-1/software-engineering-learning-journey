@@ -1,0 +1,6 @@
+name = "supabase-keepalive"
+main = "src/index.js"
+compatibility_date = "2026-12-27"
+
+[triggers]
+crons = ["0 6 * * *"]
